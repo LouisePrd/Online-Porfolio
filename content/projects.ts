@@ -146,35 +146,6 @@ const DATA: Project[] = [
     },
   },
   {
-    slug: "les-nananimaux",
-    title: "Les Nananimaux",
-    cat: "web",
-    date: "2026",
-    img: "/imgs/projects/nananimaux/generation.webp",
-    tags: ["Three.js", "Vite", "JavaScript"],
-    links: { source: "https://github.com/LouisePrd/les-nananimaux", report: "https://canva.link/tyggqsz9scrbp8v" },
-    intro: {
-      fr: "Un projet d’art génératif 3D inspiré des Nanas de Niki de Saint Phalle.",
-      en: "A generative 3D art project inspired by Niki de Saint Phalle's Nanas.",
-    },
-    desc: {
-      fr: "Une famille interactive de créatures hybrides qui mêle les silhouettes colorées des Nanas de Niki de Saint Phalle à des attributs animaux. Chaque génération est unique, avec des poses, motifs, palettes et silhouettes personnalisables, ainsi qu’une galerie et un mode essaim.",
-      en: "An interactive family of hybrid creatures combining the colorful silhouettes of Niki de Saint Phalle's Nanas with animal attributes. Each generation is unique, with customizable poses, patterns, palettes and silhouettes, as well as a gallery and swarm mode.",
-    },
-    type: {
-      fr: "Art génératif / 3D interactive",
-      en: "Generative Art / Interactive 3D",
-    },
-    context: {
-      fr: "Projet en binôme pour le cours d’art génératif à la Sorbonne",
-      en: "Pair project for the generative art course at Sorbonne Paris",
-    },
-    media: {
-      images: ["/imgs/projects/nananimaux/generation.webp", "/imgs/projects/nananimaux/essaim.webp"],
-      canvaUrl: "https://www.canva.com/design/DAHZMEUW1Us/SZv7eoQNTVsayo31x-D_3A/view?embed",
-    },
-  },
-  {
     slug: "quantum-art",
     title: "Quantum Art",
     cat: "art",
