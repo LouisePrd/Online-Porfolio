@@ -198,12 +198,12 @@ export const ASSOCIATIONS: Association[] = [
       {
         fr: {
           role: "Vice-présidente",
-          dates: "Juil. 2025 - aujourd’hui",
+          dates: "Juil. 2025 - août 2026",
           text: "Co-direction de la stratégie de l’association pour promouvoir les arts et la culture sur le campus : développement du site bda-esiee.fr, organisation d’événements artistiques et gestion administrative.",
         },
         en: {
           role: "Vice-president",
-          dates: "July 2025 - now",
+          dates: "July 2025 - Aug. 2026",
           text: "Co-directed the association’s strategy to promote arts and culture on campus: developed the bda-esiee.fr website, helped organise artistic events and managed administrative tasks.",
         },
       },
