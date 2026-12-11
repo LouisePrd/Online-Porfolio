@@ -214,35 +214,35 @@ const DATA: Project[] = [
       images: ["/imgs/projects/nananimaux/atelier-cerf.webp", "/imgs/projects/nananimaux/atelier-lapin.webp", "/imgs/projects/nananimaux/galerie.webp"],
     },
   },
-  {
-    slug: "quantum-art",
-    title: "Quantum Art",
-    cat: "art",
-    date: "2026",
-    img: "/imgs/projects/quantum-art/minia-quantum.webp",
-    tags: ["Python", "Matplotlib"],
-    links: { report: "https://canva.link/mq70cqahrigg000" },
-    intro: {
-      fr: "Un projet d’art génératif qui utilise l’informatique quantique.",
-      en: "A generative art project using quantum computing.",
-    },
-    desc: {
-      fr: "Ce projet explore la génération procédurale d’art optique, inspirée de Victor Vasarely, en y intégrant des concepts d’informatique quantique. L’objectif : relier la logique mathématique des qubits à la génération de grilles graphiques déformées.",
-      en: "This project explores the procedural generation of optical art, inspired by Victor Vasarely, by integrating quantum computing concepts. The goal is to link the mathematical logic of qubits to the generation of deformed graphical grids.",
-    },
-    type: {
-      fr: "Art génératif / algorithmique",
-      en: "Generative Art / Algorithmic",
-    },
-    context: {
-      fr: "Initiation à l’informatique quantique appliquée à l’art génératif",
-      en: "Introduction to the use of quantum computing in the creation of generative art",
-    },
-    media: {
-      gifs: ["/imgs/projects/quantum-art/vasarely_entanglement.gif", "/imgs/projects/quantum-art/vasarely_quantum_pulse.gif"],
-      canvaUrl: "https://www.canva.com/design/DAG_m1MBaYg/sqxutPoqpSarshD5KnnXfA/view?embed",
-    },
-  },
+//   {
+//     slug: "quantum-art",
+//     title: "Quantum Art",
+//     cat: "art",
+//     date: "2026",
+//     img: "/imgs/projects/quantum-art/minia-quantum.webp",
+//     tags: ["Python", "Matplotlib"],
+//     links: { report: "https://canva.link/mq70cqahrigg000" },
+//     intro: {
+//       fr: "Un projet d’art génératif qui utilise l’informatique quantique.",
+//       en: "A generative art project using quantum computing.",
+//     },
+//     desc: {
+//       fr: "Ce projet explore la génération procédurale d’art optique, inspirée de Victor Vasarely, en y intégrant des concepts d’informatique quantique. L’objectif : relier la logique mathématique des qubits à la génération de grilles graphiques déformées.",
+//       en: "This project explores the procedural generation of optical art, inspired by Victor Vasarely, by integrating quantum computing concepts. The goal is to link the mathematical logic of qubits to the generation of deformed graphical grids.",
+//     },
+//     type: {
+//       fr: "Art génératif / algorithmique",
+//       en: "Generative Art / Algorithmic",
+//     },
+//     context: {
+//       fr: "Initiation à l’informatique quantique appliquée à l’art génératif",
+//       en: "Introduction to the use of quantum computing in the creation of generative art",
+//     },
+//     media: {
+//       gifs: ["/imgs/projects/quantum-art/vasarely_entanglement.gif", "/imgs/projects/quantum-art/vasarely_quantum_pulse.gif"],
+//       canvaUrl: "https://www.canva.com/design/DAG_m1MBaYg/sqxutPoqpSarshD5KnnXfA/view?embed",
+//     },
+//   },
   {
     slug: "regard",
     title: "Regard",

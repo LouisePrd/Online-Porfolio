@@ -8,7 +8,7 @@ const nextConfig: NextConfig = {
     return [
       { source: "/projects/it/piageon", destination: "/projects/piageon", permanent: true },
       { source: "/projects/playground/les-nananimaux", destination: "/projects/les-nananimaux", permanent: true },
-      { source: "/projects/playground/quantum-art", destination: "/projects/quantum-art", permanent: true },
+      // { source: "/projects/playground/quantum-art", destination: "/projects/quantum-art", permanent: true },
       { source: "/projects/it/preWatch", destination: "/experiences", permanent: true },
       { source: "/projects/prewatch", destination: "/experiences", permanent: true },
       { source: "/projects/it/architech", destination: "/projects/architech", permanent: true },
