@@ -46,6 +46,47 @@ export interface Project {
 
 const DATA: Project[] = [
   {
+    slug: "logyze",
+    title: "Logyze",
+    cat: "web",
+    date: "2026",
+    img: "/imgs/projects/logyze/thumbnail.webp",
+    tags: ["React", "TypeScript", "Three.js", "React Three Fiber", "UX/UI"],
+    links: {},
+    intro: {
+      fr: "Un prototype qui montre en direct le travail d’une équipe d’agents IA financiers, dans une tour en 3D.",
+      en: "A prototype that shows a team of financial AI agents at work, live, inside a 3D tower.",
+    },
+    desc: {
+      fr: "Logyze produit des analyses financières grâce à 28 agents IA, mais le travail qui mène au rapport reste invisible.\n\nNotre réponse : le montrer. L’utilisateur.rice pose une question, puis suit en direct une tour en 3D où chaque étage abrite une équipe d’agents qui cherchent l’information, la rapportent et la font vérifier. Le rapport final relie chaque chiffre à sa source et signale les désaccords entre agents. Une métaphore spatiale accessible à tous, dans un style sobre pensé pour un public financier.",
+      en: "Logyze produces financial analyses with 28 AI agents, but the work behind the report stays invisible.\n\nOur answer: show it. Users ask a question, then watch a live 3D tower where each floor hosts a team of agents who look for information, bring it back and get it checked. The final report links every figure to its source and flags disagreements between agents. A spatial metaphor anyone can understand, in a sober style designed for a financial audience.",
+    },
+    type: {
+      fr: "Prototype web / UX/UI",
+      en: "Web Prototype / UX/UI",
+    },
+    context: {
+      fr: "Hackathon d’une semaine du M2 DIMI pour la start-up Logyze",
+      en: "One-week M2 DIMI hackathon for the start-up Logyze",
+    },
+    media: {
+      rows: [
+        [
+          { src: "/imgs/projects/logyze/accueil.webp", w: 1600, h: 960 },
+          { src: "/imgs/projects/logyze/suivi-chat.webp", w: 1600, h: 960 },
+        ],
+        [
+          { src: "/imgs/projects/logyze/immeuble-3d.webp", w: 1600, h: 960 },
+          { src: "/imgs/projects/logyze/rapport.webp", w: 1600, h: 960 },
+        ],
+        [
+          { src: "/imgs/projects/logyze/hackathon-1.webp", w: 2048, h: 1152 },
+          { src: "/imgs/projects/logyze/hackathon-2.webp", w: 2048, h: 1152 },
+        ],
+      ],
+    },
+  },
+  {
     slug: "architech",
     title: "Architech",
     cat: "web",

@@ -24,7 +24,7 @@ export function rootMetadata(lang: Lang): Metadata {
 
 export default function RootLayout({ lang, children }: { lang: Lang; children: ReactNode }) {
   return (
-    <html lang={lang} suppressHydrationWarning>
+    <html lang={lang} data-scroll-behavior="smooth" suppressHydrationWarning>
       <body suppressHydrationWarning>{children}</body>
     </html>
   );

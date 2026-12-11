@@ -1292,6 +1292,7 @@
 }
 .pdDesc {
   margin: 0;
+  white-space: pre-line;
   max-width: 720px;
   font-size: 18px;
   line-height: 1.6;
