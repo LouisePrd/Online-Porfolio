@@ -55,9 +55,10 @@ export default function ProjectDrawer({
   if (!cur) return null;
   const step = (d: number) => onChange(list[(idx + d + list.length) % list.length].slug);
 
-  const links: { href: string; label: string; external: boolean }[] = [];
+  const links: { href: string; label: string; external: boolean }[] = [
+    { href: projectHref(cur, lang), label: `${t.details} →`, external: false },
+  ];
   if (cur.links.live) links.push({ href: cur.links.live, label: `${t.live} ↗`, external: true });
-  links.push({ href: projectHref(cur, lang), label: `${t.details} →`, external: false });
   if (cur.links.source) links.push({ href: cur.links.source, label: `${t.source} ↗`, external: true });
 
   return (
