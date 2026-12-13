@@ -1,3 +1,4 @@
+import { IMAGE_ALTS } from "./imageAlts";
 import type { Lang } from "./site";
 
 export type Category = "web" | "apps" | "art";
@@ -94,7 +95,7 @@ const DATA: Project[] = [
     img: "/imgs/projects/architech/mockup-hand.png",
     cover: { src: "/imgs/projects/architech/mockup-hand.png", bg: "#e6e0d4" },
     tags: ["Next.js", "Firebase", "Cloudinary", "PDFMake"],
-    links: { live: "http://architech-webapp.netlify.app/", source: "https://github.com/imac-web/architech-webapp", report: "https://www.canva.com/design/DAG_QtTxkLg/d1r3yhwzDoAA43YF55tTIw/edit?utm_content=DAG_QtTxkLg&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton" },
+    links: { live: "http://architech-webapp.netlify.app/", source: "https://github.com/imac-web/architech-webapp", report: "https://canva.link/dgtddrqp4sqk5vj" },
     intro: {
       fr: "Une solution SaaS dédiée aux architectes pour simplifier la rédaction des Diagnostics Techniques Globaux (DTG).",
       en: "A SaaS solution dedicated to architects for streamlining General Technical Diagnostic (DTG) reports.",
@@ -615,5 +616,20 @@ export const findProject = (slug: string) => PROJECTS.find((p) => p.slug === slu
 const pick = (v: string | Localized, lang: Lang) => (typeof v === "string" ? v : v[lang]);
 export const projectTitle = (p: Project, lang: Lang) => pick(p.title, lang);
 export const projectTags = (p: Project, lang: Lang) => p.tags.map((t) => pick(t, lang));
+
+/**
+ * What an image shows, without the project title (see content/imageAlts.ts). Empty if not described.
+ * Entries are written in lowercase so they read well after "Title – "; used alone, the first letter is capitalised.
+ */
+export const imageCaption = (src: string, lang: Lang) => {
+  const c = IMAGE_ALTS[src]?.[lang] ?? "";
+  return c.charAt(0).toUpperCase() + c.slice(1);
+};
+
+/** Alt text of a project image: "Title – what it shows", or the title alone. */
+export const imageAlt = (p: Project, src: string, lang: Lang) => {
+  const caption = IMAGE_ALTS[src]?.[lang];
+  return caption ? `${projectTitle(p, lang)} – ${caption}` : projectTitle(p, lang);
+};
 
 export const projectHref = (p: Project, lang: Lang) => `${lang === "en" ? "/en" : ""}/projects/${p.slug}`;

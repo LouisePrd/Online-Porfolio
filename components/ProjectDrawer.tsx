@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef } from "react";
 import { type Lang, T } from "@/content/site";
-import { type Project, projectHref, projectTitle, projectTags } from "@/content/projects";
+import { type Project, imageAlt, projectHref, projectTitle, projectTags } from "@/content/projects";
 import s from "@/styles/site.module.css";
 
 export function openOnPlainClick(e: React.MouseEvent, open: () => void) {
@@ -95,7 +95,7 @@ export default function ProjectDrawer({
           </div>
         </div>
         <div className={s.drawerImg}>
-          <Image src={cur.img} alt={projectTitle(cur, lang)} fill sizes="(max-width: 580px) 100vw, 580px" />
+          <Image src={cur.img} alt={imageAlt(cur, cur.img, lang)} fill sizes="(max-width: 580px) 100vw, 580px" />
         </div>
         <div className={s.drawerBody}>
           <h3 id="drawer-title" className={s.drawerTitle}>{projectTitle(cur, lang)}</h3>

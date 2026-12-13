@@ -6,9 +6,10 @@ import { type Lang, T } from "@/content/site";
 import { ImageViewer } from "@/components/ZoomImage";
 import s from "@/styles/site.module.css";
 
-type Slide = { src: string; w: number; h: number };
+type Slide = { src: string; w: number; h: number; alt: string };
 
-export default function Carousel({ slides, alt, lang }: { slides: Slide[]; alt: string; lang: Lang }) {
+/** `label` names the whole carousel; each slide has its own alt. */
+export default function Carousel({ slides, label, lang }: { slides: Slide[]; label: string; lang: Lang }) {
   const t = T[lang];
   const track = useRef<HTMLDivElement>(null);
   const [cur, setCur] = useState(0);
@@ -34,19 +35,19 @@ export default function Carousel({ slides, alt, lang }: { slides: Slide[]; alt: 
         tabIndex={0}
         role="region"
         aria-roledescription="carousel"
-        aria-label={alt}
+        aria-label={label}
       >
-        {slides.map(({ src }, i) => (
+        {slides.map(({ src, alt }, i) => (
           <button
             key={src}
             type="button"
             className={`${s.carouselSlide} ${s.zoomBtn}`}
             aria-hidden={i !== cur}
             tabIndex={i === cur ? 0 : -1}
-            aria-label={`${t.openPhoto} : ${alt} ${i + 1}`}
+            aria-label={`${t.openPhoto} : ${alt}`}
             onClick={() => setZoomed(i)}
           >
-            <Image src={src} alt={`${alt} ${i + 1}`} fill sizes="(max-width: 1200px) 100vw, 1200px" />
+            <Image src={src} alt={alt} fill sizes="(max-width: 1200px) 100vw, 1200px" />
           </button>
         ))}
       </div>
@@ -56,7 +57,7 @@ export default function Carousel({ slides, alt, lang }: { slides: Slide[]; alt: 
         <button type="button" className={s.iconBtn} onClick={() => go(cur + 1)} aria-label={t.scrollNext}>→</button>
       </div>
       {zoomed !== null && (
-        <ImageViewer src={slides[zoomed].src} alt={`${alt} ${zoomed + 1}`} lang={lang} onClose={() => setZoomed(null)} />
+        <ImageViewer src={slides[zoomed].src} alt={slides[zoomed].alt} lang={lang} onClose={() => setZoomed(null)} />
       )}
     </div>
   );

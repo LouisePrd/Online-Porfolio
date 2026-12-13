@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { type Lang, T, routes } from "@/content/site";
-import { PROJECTS, type Project, type Sized, projectHref, projectTitle, projectTags } from "@/content/projects";
+import { PROJECTS, type Project, type Sized, imageAlt, projectHref, projectTitle, projectTags } from "@/content/projects";
 import Carousel from "@/components/Carousel";
 import ShortFooter from "@/components/ShortFooter";
 import ZoomImage from "@/components/ZoomImage";
@@ -118,7 +118,7 @@ export default function ProjectPage({ p, lang }: { p: Project; lang: Lang }) {
           {m.videos && m.videos.length > 0 && (
             <div className={s.pdGrid}>
               {m.videos.map((src) => (
-                <video key={src} className={s.pdImg} src={src} controls muted loop playsInline preload="metadata" />
+                <video key={src} className={s.pdImg} src={src} aria-label={imageAlt(p, src, lang)} controls muted loop playsInline preload="metadata" />
               ))}
             </div>
           )}
@@ -128,11 +128,11 @@ export default function ProjectPage({ p, lang }: { p: Project; lang: Lang }) {
               {m.logos && m.logos.length > 0 && (
                 <div className={s.pdLogos}>
                   {m.logos.map(({ src, w, h }) => (
-                    <Image key={src} src={src} alt={`${projectTitle(p, lang)} logo`} width={w} height={h} className={s.pdImg} sizes="260px" />
+                    <Image key={src} src={src} alt={imageAlt(p, src, lang)} width={w} height={h} className={s.pdImg} sizes="260px" />
                   ))}
                 </div>
               )}
-              {m.carousel && m.carousel.length > 0 && <Carousel slides={m.carousel} alt={projectTitle(p, lang)} lang={lang} />}
+              {m.carousel && m.carousel.length > 0 && <Carousel slides={m.carousel.map((sl) => ({ ...sl, alt: imageAlt(p, sl.src, lang) }))} label={projectTitle(p, lang)} lang={lang} />}
             </div>
           )}
 
@@ -142,7 +142,7 @@ export default function ProjectPage({ p, lang }: { p: Project; lang: Lang }) {
                 return (
                   <div key={stack[0].src} className={s.pdStack} style={{ "--w": width } as React.CSSProperties}>
                     {stack.map(({ src, w, h }) => (
-                      <ZoomImage key={src} src={src} w={w} h={h} alt={projectTitle(p, lang)} lang={lang} sizes={row.length > 1 ? "(max-width: 800px) 100vw, 50vw" : "100vw"} />
+                      <ZoomImage key={src} src={src} w={w} h={h} alt={imageAlt(p, src, lang)} lang={lang} sizes={row.length > 1 ? "(max-width: 800px) 100vw, 50vw" : "100vw"} />
                     ))}
                   </div>
                 );
@@ -153,13 +153,13 @@ export default function ProjectPage({ p, lang }: { p: Project; lang: Lang }) {
           {m.images?.some((img) => typeof img !== "string") && (
             <div className={s.pdRow}>
               {m.images.filter((img) => typeof img !== "string").map(({ src, w, h }) => (
-                <ZoomImage key={src} src={src} w={w} h={h} alt={projectTitle(p, lang)} lang={lang} sizes="(max-width: 800px) 100vw, 50vw" />
+                <ZoomImage key={src} src={src} w={w} h={h} alt={imageAlt(p, src, lang)} lang={lang} sizes="(max-width: 800px) 100vw, 50vw" />
               ))}
             </div>
           )}
 
           {m.panorama && (
-            <ZoomImage src={m.panorama} w={1600} h={600} alt={projectTitle(p, lang)} lang={lang} sizes="100vw" />
+            <ZoomImage src={m.panorama} w={1600} h={600} alt={imageAlt(p, m.panorama, lang)} lang={lang} sizes="100vw" />
           )}
 
           {m.images?.some((img) => typeof img === "string") && (
@@ -176,7 +176,7 @@ export default function ProjectPage({ p, lang }: { p: Project; lang: Lang }) {
                 </div>
               )}
               {m.images.filter((img) => typeof img === "string").map((src) => (
-                <ZoomImage key={src} src={src} w={1200} h={750} alt={projectTitle(p, lang)} lang={lang} sizes="(max-width: 800px) 100vw, 50vw" />
+                <ZoomImage key={src} src={src} w={1200} h={750} alt={imageAlt(p, src, lang)} lang={lang} sizes="(max-width: 800px) 100vw, 50vw" />
               ))}
             </div>
           )}
@@ -184,7 +184,7 @@ export default function ProjectPage({ p, lang }: { p: Project; lang: Lang }) {
           {m.verticalImages && m.verticalImages.length > 0 && (
             <div className={s.pdGridTall}>
               {m.verticalImages.map((src) => (
-                <ZoomImage key={src} src={src} w={500} h={1000} alt={projectTitle(p, lang)} lang={lang} sizes="(max-width: 800px) 50vw, 25vw" />
+                <ZoomImage key={src} src={src} w={500} h={1000} alt={imageAlt(p, src, lang)} lang={lang} sizes="(max-width: 800px) 50vw, 25vw" />
               ))}
             </div>
           )}
@@ -192,7 +192,7 @@ export default function ProjectPage({ p, lang }: { p: Project; lang: Lang }) {
           {m.gifs && m.gifs.length > 0 && (
             <div className={s.pdGrid}>
               {m.gifs.map((src) => (
-                <ZoomImage key={src} src={src} w={800} h={450} alt={projectTitle(p, lang)} lang={lang} unoptimized />
+                <ZoomImage key={src} src={src} w={800} h={450} alt={imageAlt(p, src, lang)} lang={lang} unoptimized />
               ))}
             </div>
           )}

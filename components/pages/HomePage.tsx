@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { CONTACT, type Lang, SOCIALS, T, routes } from "@/content/site";
-import { FEATURED, PROJECTS, type Project, projectHref, projectTitle } from "@/content/projects";
+import { FEATURED, PROJECTS, type Project, imageCaption, projectHref, projectTitle } from "@/content/projects";
 import ExperienceTimeline from "@/components/ExperienceTimeline";
 import InspirationStrip from "@/components/InspirationStrip";
 import ProjectDrawer, { openOnPlainClick } from "@/components/ProjectDrawer";
@@ -87,7 +87,7 @@ export default function HomePage({ lang }: { lang: Lang }) {
               {side.map((p, i) => (
                 <Link key={p.slug} href={projectHref(p, lang)} className={`${s.cardBtn} ${s.sideCard}`} onClick={(e) => openOnPlainClick(e, () => setCur(p.slug))}>
                   <span className={`${s.media} ${s.r169}`} style={{ display: "block" }}>
-                    <Image src={p.img} alt={projectTitle(p, lang)} fill sizes="(max-width: 800px) 45vw, 18vw" className={s.mediaImg} />
+                    <Image src={p.img} alt={imageCaption(p.img, lang)} fill sizes="(max-width: 800px) 45vw, 18vw" className={s.mediaImg} />
                   </span>
                   <span className={s.cardText}>
                     <span className={s.cat}>
@@ -152,7 +152,7 @@ function LeadCard({ p, n, lang, onOpen }: { p: Project; n: number; lang: Lang; o
       >
         <Image
           src={p.cover?.src ?? p.img}
-          alt={projectTitle(p, lang)}
+          alt={imageCaption(p.cover?.src ?? p.img, lang)}
           fill
           sizes="(max-width: 800px) 100vw, 60vw"
           className={s.mediaImg}

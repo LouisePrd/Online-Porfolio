@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
 import { type Lang, T, routes } from "@/content/site";
-import { CATEGORIES, type Category, PROJECTS, projectHref, projectTitle } from "@/content/projects";
+import { CATEGORIES, type Category, PROJECTS, imageCaption, projectHref, projectTitle } from "@/content/projects";
 import ProjectDrawer, { openOnPlainClick } from "@/components/ProjectDrawer";
 import ShortFooter from "@/components/ShortFooter";
 import Shell from "@/components/Shell";
@@ -53,7 +53,7 @@ export default function ProjectsPage({ lang }: { lang: Lang }) {
               <span className={`${s.media} ${s.mediaLight} ${s.r169}`} style={{ display: "block" }}>
                 <Image
                   src={p.img}
-                  alt={projectTitle(p, lang)}
+                  alt={imageCaption(p.img, lang)}
                   fill
                   sizes="(max-width: 700px) 100vw, (max-width: 1100px) 50vw, 33vw"
                   className={s.mediaImg}
