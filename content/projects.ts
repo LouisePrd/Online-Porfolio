@@ -52,7 +52,7 @@ const DATA: Project[] = [
     date: "2026",
     img: "/imgs/projects/logyze/thumbnail.webp",
     tags: ["React", "TypeScript", "Three.js", "React Three Fiber", "UX/UI"],
-    links: {},
+    links: { report: "https://www.figma.com/deck/3U6r8GEK6wEpg0wY5MPcrA/Logyze-Hackathon?node-id=0-20&t=fXP40zSTzigrFuit-1" },
     intro: {
       fr: "Un prototype qui montre en direct le travail d’une équipe d’agents IA financiers, dans une tour en 3D.",
       en: "A prototype that shows a team of financial AI agents at work, live, inside a 3D tower.",
@@ -606,7 +606,7 @@ export const PROJECTS: Project[] = [...DATA].sort((a, b) => {
 });
 
 /** Home "Latest work": the first is the large card. */
-export const FEATURED: Project[] = ["architech", "piageon", "regard", "mari-e"].map(
+export const FEATURED: Project[] = ["architech", "logyze", "piageon", "regard"].map(
   (slug) => PROJECTS.find((p) => p.slug === slug)!,
 );
 
