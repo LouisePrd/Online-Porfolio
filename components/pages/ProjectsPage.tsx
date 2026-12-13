@@ -1,10 +1,11 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { useState } from "react";
 import { type Lang, T, routes } from "@/content/site";
-import { CATEGORIES, type Category, PROJECTS, projectTitle } from "@/content/projects";
-import ProjectDrawer from "@/components/ProjectDrawer";
+import { CATEGORIES, type Category, PROJECTS, projectHref, projectTitle } from "@/content/projects";
+import ProjectDrawer, { openOnPlainClick } from "@/components/ProjectDrawer";
 import ShortFooter from "@/components/ShortFooter";
 import Shell from "@/components/Shell";
 import SiteNav from "@/components/SiteNav";
@@ -48,7 +49,7 @@ export default function ProjectsPage({ lang }: { lang: Lang }) {
       <main className={`${s.container} ${s.projMain}`}>
         <div className={s.projGrid}>
           {list.map((p, i) => (
-            <button key={p.slug} type="button" className={`${s.cardBtn} ${s.gridCard}`} onClick={() => setCur(p.slug)}>
+            <Link key={p.slug} href={projectHref(p, lang)} className={`${s.cardBtn} ${s.gridCard}`} onClick={(e) => openOnPlainClick(e, () => setCur(p.slug))}>
               <span className={`${s.media} ${s.mediaLight} ${s.r169}`} style={{ display: "block" }}>
                 <Image
                   src={p.img}
@@ -64,7 +65,7 @@ export default function ProjectsPage({ lang }: { lang: Lang }) {
                 <span className={s.gridTitle}>{projectTitle(p, lang)}</span>
                 <span className={s.gridDesc}>{p.intro[lang]}</span>
               </span>
-            </button>
+            </Link>
           ))}
         </div>
       </main>

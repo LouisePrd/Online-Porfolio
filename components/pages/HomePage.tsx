@@ -4,10 +4,10 @@ import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { CONTACT, type Lang, SOCIALS, T, routes } from "@/content/site";
-import { FEATURED, PROJECTS, type Project, projectTitle } from "@/content/projects";
+import { FEATURED, PROJECTS, type Project, projectHref, projectTitle } from "@/content/projects";
 import ExperienceTimeline from "@/components/ExperienceTimeline";
 import InspirationStrip from "@/components/InspirationStrip";
-import ProjectDrawer from "@/components/ProjectDrawer";
+import ProjectDrawer, { openOnPlainClick } from "@/components/ProjectDrawer";
 import Shell from "@/components/Shell";
 import SiteNav from "@/components/SiteNav";
 import SocialIcon from "@/components/SocialIcon";
@@ -85,7 +85,7 @@ export default function HomePage({ lang }: { lang: Lang }) {
             {lead && <LeadCard p={lead} n={1} lang={lang} onOpen={setCur} />}
             <div className={s.sideCol}>
               {side.map((p, i) => (
-                <button key={p.slug} type="button" className={`${s.cardBtn} ${s.sideCard}`} onClick={() => setCur(p.slug)}>
+                <Link key={p.slug} href={projectHref(p, lang)} className={`${s.cardBtn} ${s.sideCard}`} onClick={(e) => openOnPlainClick(e, () => setCur(p.slug))}>
                   <span className={`${s.media} ${s.r169}`} style={{ display: "block" }}>
                     <Image src={p.img} alt={projectTitle(p, lang)} fill sizes="(max-width: 800px) 45vw, 18vw" className={s.mediaImg} />
                   </span>
@@ -96,7 +96,7 @@ export default function HomePage({ lang }: { lang: Lang }) {
                     <span className={s.sideTitle}>{projectTitle(p, lang)}</span>
                     <span className={s.sideDesc}>{p.intro[lang]}</span>
                   </span>
-                </button>
+                </Link>
               ))}
               <Link href={r.projects} className={`${s.btnPink} ${s.allBtn}`}>
                 {t.allProjects} ({PROJECTS.length}) →
@@ -145,7 +145,7 @@ export default function HomePage({ lang }: { lang: Lang }) {
 function LeadCard({ p, n, lang, onOpen }: { p: Project; n: number; lang: Lang; onOpen: (id: string) => void }) {
   const t = T[lang];
   return (
-    <button type="button" className={`${s.cardBtn} ${s.leadCard}`} onClick={() => onOpen(p.slug)}>
+    <Link href={projectHref(p, lang)} className={`${s.cardBtn} ${s.leadCard}`} onClick={(e) => openOnPlainClick(e, () => onOpen(p.slug))}>
       <span
         className={`${s.media} ${s.r169}`}
         style={{ display: "block", background: p.cover?.bg }}
@@ -166,6 +166,6 @@ function LeadCard({ p, n, lang, onOpen }: { p: Project; n: number; lang: Lang; o
         <span className={s.leadTitle}>{projectTitle(p, lang)}</span>
         <span className={s.leadDesc}>{p.intro[lang]}</span>
       </span>
-    </button>
+    </Link>
   );
 }

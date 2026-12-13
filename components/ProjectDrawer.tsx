@@ -7,6 +7,12 @@ import { type Lang, T } from "@/content/site";
 import { type Project, projectHref, projectTitle, projectTags } from "@/content/projects";
 import s from "@/styles/site.module.css";
 
+export function openOnPlainClick(e: React.MouseEvent, open: () => void) {
+  if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+  e.preventDefault();
+  open();
+}
+
 export default function ProjectDrawer({
   lang,
   list,
