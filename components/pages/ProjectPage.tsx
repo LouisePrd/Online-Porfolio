@@ -199,7 +199,7 @@ export default function ProjectPage({ p, lang }: { p: Project; lang: Lang }) {
 
           {p.credits && p.credits.length > 0 && (
             <p className={s.pdCredits}>
-              {d.visualsBy}{" "}
+              {d.credits}{" "}
               {p.credits.map((c, k) => (
                 <span key={c.url}>
                   {k > 0 && (k === p.credits!.length - 1 ? ` ${d.and} ` : ", ")}

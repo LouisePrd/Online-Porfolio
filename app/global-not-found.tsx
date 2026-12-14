@@ -21,8 +21,8 @@ export default function GlobalNotFound() {
         <Shell>
           <main className={`${s.container} ${s.projHeader}`}>
             <h1 className={s.projH1}>404</h1>
-            <p className={s.intro}>Cette page n’existe pas (ou plus).</p>
-            <p className={s.intro} lang="en">This page doesn’t exist (anymore).</p>
+            <p className={s.intro}>{"Cette page n'existe pas (ou plus)."}</p>
+            <p className={s.intro} lang="en">{"This page doesn't exist (anymore)."}</p>
             <div className={s.ctaRow}>
               <Link href="/" className={s.btnPrimary}>Accueil</Link>
               <Link href="/en" className={s.btnHighlight} lang="en">Home (EN)</Link>
