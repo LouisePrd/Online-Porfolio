@@ -114,7 +114,7 @@ const DATA: Project[] = [
     },
     credits: [
       { name: "Flavien IZACKOVIC", url: "https://www.behance.net/izackovflavien" },
-      { name: "Sousada Boualapha", url: "https://sousada-b.netlify.app/en" },
+      { name: "Sousada BOUALAPHA", url: "https://www.linkedin.com/in/sousada-boualapha-45292043b/" },
     ],
     media: {
       images: [
