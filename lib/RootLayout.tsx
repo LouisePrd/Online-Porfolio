@@ -16,8 +16,8 @@ export function rootMetadata(lang: Lang): Metadata {
     title: lang === "fr" ? "Louise Peridy | Développeuse créative" : "Louise Peridy | Creative developer",
     description:
       lang === "fr"
-        ? "Portfolio de Louise Peridy, développeuse créative entre code et art."
-        : "Portfolio of Louise Peridy, a creative developer between code and art.",
+        ? "Portfolio de Louise Peridy, développeuse créative : full-stack, avec une vraie sensibilité UI/UX."
+        : "Portfolio of Louise Peridy, a creative developer: full-stack, with a real eye for UI/UX.",
     icons: { icon: "/imgs/props/memoji.png" },
   };
 }

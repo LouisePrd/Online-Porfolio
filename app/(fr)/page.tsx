@@ -6,7 +6,7 @@ export const metadata: Metadata = pageMeta(
   "fr",
   "/",
   "Louise Peridy | Développeuse créative",
-  "Portfolio de Louise Peridy, développeuse créative entre code et art : expériences WebGL, univers 3D, jeux et applis web.",
+  "Portfolio de Louise Peridy, développeuse créative full-stack & UI/UX : applis web, interfaces, expériences WebGL et 3D.",
 );
 
 export default function Page() {
