@@ -23,7 +23,7 @@ export const JOBS: Job[] = [
   {
     company: "TV5MONDE",
     logo: "/imgs/logos/Logo_TV5_Monde.webp",
-    years: "2026 - 27",
+    years: "2026 - 2027",
     current: true,
     tags: ["SSO", "OAuth2", "SAML / OIDC", "Data migration", "Agile"],
     fr: {
@@ -81,7 +81,7 @@ export const JOBS: Job[] = [
     company: "prewatch-lab",
     logo: "/imgs/logos/prewatch.webp",
     logoDark: true,
-    years: "2025 - 26",
+    years: "2025 - 2026",
     tags: ["WebGL", "3DGS", "PlayCanvas", "VR", "Next.js"],
     fr: {
       role: "Développeuse WebGL (freelance & stage)",
@@ -111,7 +111,7 @@ export const JOBS: Job[] = [
   {
     company: "POINT.P - SGDB France",
     logo: "/imgs/logos/pointp.webp",
-    years: "2022 - 23",
+    years: "2022 - 2023",
     tags: ["JIRA", "AB Tasty", "WordPress", "Marketing"],
     fr: {
       role: "Assistante chef de projet web (alternance)",
@@ -266,7 +266,7 @@ export const SKILLS: SkillGroup[] = [
   {
     fr: { title: "Développement web", text: "Applications web, API et bases de données, du front au back." },
     en: { title: "Web development", text: "Web apps, APIs and databases, front to back." },
-    items: ["React", "Next.js", "TypeScript", "Node.js", "SQL / NoSQL"],
+    items: ["React", "Next.js", "TypeScript", "Node.js", "Firebase", "SQL / NoSQL"],
   },
   {
     fr: { title: "3D, jeux & temps réel", text: "Expériences interactives dans le navigateur et moteurs de jeu." },

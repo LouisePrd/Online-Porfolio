@@ -559,7 +559,7 @@
 .timeline::before {
   content: "";
   position: absolute;
-  left: 130px;
+  left: 150px;
   top: 10px;
   bottom: 10px;
   width: 2px;
@@ -568,7 +568,7 @@
 .tlItem {
   position: relative;
   display: grid;
-  grid-template-columns: 110px minmax(0, 1fr);
+  grid-template-columns: 130px minmax(0, 1fr);
   gap: 48px;
   padding-bottom: 44px;
 }
@@ -586,7 +586,7 @@
 }
 .tlDot {
   position: absolute;
-  left: 124px;
+  left: 144px;
   top: 6px;
   width: 14px;
   height: 14px;
