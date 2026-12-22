@@ -36,8 +36,8 @@ export const IMAGE_ALTS: Record<string, Record<Lang, string>> = {
   "/imgs/projects/piageon/preview.webp": { fr: "l'île flottante low-poly et ses pigeons", en: "the low-poly floating island and its pigeons" },
   "/imgs/projects/piageon/isle.webp": { fr: "pigeons de différents partis dans la forêt de l'île", en: "pigeons from different parties in the island's forest" },
   "/imgs/projects/piageon/top-isle.webp": { fr: "l'île vue du dessus", en: "the island seen from above" },
-  "/imgs/projects/piageon/idle.gif": { fr: "pigeon 3D animé au repos", en: "animated 3D pigeon, idle" },
-  "/imgs/projects/piageon/die.gif": { fr: "pigeon 3D animé qui meurt", en: "animated 3D pigeon dying" },
+  "/imgs/projects/piageon/idle.webp": { fr: "pigeon 3D animé au repos", en: "animated 3D pigeon, idle" },
+  "/imgs/projects/piageon/die.webp": { fr: "pigeon 3D animé qui meurt", en: "animated 3D pigeon dying" },
 
   // Les Nananimaux
   "/imgs/projects/nananimaux/atelier-cerf.webp": { fr: "atelier : une Nana avec des bois de cerf", en: "workshop: a Nana with deer antlers" },
@@ -61,7 +61,6 @@ export const IMAGE_ALTS: Record<string, Record<Lang, string>> = {
   "/imgs/projects/averagePlayer/Champions.webp": { fr: "liste des champions", en: "list of champions" },
   "/imgs/projects/averagePlayer/Guesser.png": { fr: "quiz : deviner le champion", en: "quiz: guess the champion" },
   "/imgs/projects/averagePlayer/Scoreboard.png": { fr: "classement des joueur.euses", en: "player scoreboard" },
-  "/imgs/projects/averagePlayer/SmashOrPass.webp": { fr: "statistiques du mode « Smash or Pass »", en: "“Smash or Pass” mode statistics" },
 
   // RER A Gate
   "/imgs/projects/rerAGate/rer-a-gate.webp": { fr: "écran titre en pixel art avec les contrôleurs", en: "pixel-art title screen with the ticket inspectors" },
