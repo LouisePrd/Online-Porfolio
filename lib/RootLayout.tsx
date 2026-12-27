@@ -13,11 +13,11 @@ export function rootMetadata(lang: Lang): Metadata {
     metadataBase: new URL(SITE_URL),
     applicationName: SITE_NAME,
     authors: [{ name: SITE_NAME }],
-    title: lang === "fr" ? "Louise Peridy | Développeuse créative" : "Louise Peridy | Creative developer",
+    title: lang === "fr" ? "Louise Peridy | Développeuse full-stack, produit & design" : "Louise Peridy | Full-stack developer, product & design",
     description:
       lang === "fr"
-        ? "Portfolio de Louise Peridy, développeuse créative : full-stack, avec une vraie sensibilité UI/UX."
-        : "Portfolio of Louise Peridy, a creative developer: full-stack, with a real eye for UI/UX.",
+        ? "Portfolio de Louise Peridy, développeuse full-stack orientée produit et design."
+        : "Portfolio of Louise Peridy, a full-stack developer with a product and design focus.",
     icons: { icon: "/imgs/props/memoji.png" },
   };
 }

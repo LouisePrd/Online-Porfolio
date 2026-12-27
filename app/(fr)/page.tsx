@@ -5,8 +5,8 @@ import HomePage from "@/components/pages/HomePage";
 export const metadata: Metadata = pageMeta(
   "fr",
   "/",
-  "Louise Peridy | Développeuse créative",
-  "Portfolio de Louise Peridy, développeuse créative full-stack & UI/UX : applis web, interfaces, expériences WebGL et 3D.",
+  "Louise Peridy | Développeuse full-stack, produit & design",
+  "Portfolio de Louise Peridy, développeuse full-stack orientée produit et design : cadrage, UI/UX, front-end et back-end. Disponible en CDI à partir de septembre 2027.",
 );
 
 export default function Page() {

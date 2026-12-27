@@ -23,7 +23,7 @@ export function pageMeta(lang: Lang, frPath: string, title: string, description:
     url: `/og/${lang}`,
     width: 1200,
     height: 630,
-    alt: lang === "fr" ? "Louise Peridy, développeuse créative" : "Louise Peridy, creative developer",
+    alt: lang === "fr" ? "Louise Peridy, développeuse full-stack, produit & design" : "Louise Peridy, full-stack developer, product & design",
   };
   return {
     title,

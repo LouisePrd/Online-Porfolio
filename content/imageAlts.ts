@@ -60,7 +60,7 @@ export const IMAGE_ALTS: Record<string, Record<Lang, string>> = {
   // Average Player
   "/imgs/projects/averagePlayer/Champions.webp": { fr: "liste des champions", en: "list of champions" },
   "/imgs/projects/averagePlayer/Guesser.png": { fr: "quiz : deviner le champion", en: "quiz: guess the champion" },
-  "/imgs/projects/averagePlayer/Scoreboard.png": { fr: "classement des joueur.euses", en: "player scoreboard" },
+  "/imgs/projects/averagePlayer/Scoreboard.png": { fr: "classement des joueurs", en: "player scoreboard" },
 
   // RER A Gate
   "/imgs/projects/rerAGate/rer-a-gate.webp": { fr: "écran titre en pixel art avec les contrôleurs", en: "pixel-art title screen with the ticket inspectors" },

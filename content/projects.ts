@@ -26,7 +26,16 @@ export interface Project {
   desc: Localized;
   type: Localized;
   context: Localized;
+  /** Case study: what I did on the project */
+  role?: Localized;
+  /** Case study: what came out of it */
+  result?: Localized;
+  /** Moved to the collapsed "Archive" section of the projects page (URL and sitemap unchanged) */
+  archived?: boolean;
+  /** Who made the visuals ("Visuals by …") */
   credits?: { name: string; url: string }[];
+  /** Teammates, shown in the detail page facts ("Team") */
+  team?: { name: string; url?: string }[];
   media: {
     images?: (string | { src: string; w: number; h: number })[];
     rows?: (Sized | Sized[])[][];
@@ -70,6 +79,10 @@ const DATA: Project[] = [
       fr: "Hackathon d'une semaine du M2 DIMI pour la start-up Logyze",
       en: "One-week M2 DIMI hackathon for the startup Logyze",
     },
+    role: {
+      fr: "Benchmark, idéation en groupe et développement du prototype.",
+      en: "Benchmarking, group ideation and prototype development.",
+    },
     media: {
       rows: [
         [
@@ -95,7 +108,7 @@ const DATA: Project[] = [
     img: "/imgs/projects/architech/mockup-hand.png",
     cover: { src: "/imgs/projects/architech/mockup-hand.png", bg: "#e6e0d4" },
     tags: ["Next.js", "Firebase", "Cloudinary", "PDFMake"],
-    links: { live: "https://architech-webapp.netlify.app/", source: "https://github.com/imac-web/architech-webapp", report: "https://canva.link/dgtddrqp4sqk5vj" },
+    links: { live: "http://architech-webapp.netlify.app/", report: "https://canva.link/dgtddrqp4sqk5vj" },
     intro: {
       fr: "Une solution SaaS dédiée aux architectes pour simplifier la rédaction des Diagnostics Techniques Globaux (DTG).",
       en: "A SaaS solution dedicated to architects for streamlining General Technical Diagnostic (DTG) reports.",
@@ -112,6 +125,10 @@ const DATA: Project[] = [
       fr: "Projet de groupe pré-professionnel à l'IMAC",
       en: "Pre-professional group project at IMAC",
     },
+    role: {
+      fr: "Développeuse full-stack, orientée back-end : architecture et base de données.",
+      en: "Full-stack developer with a back-end focus: architecture and database.",
+    },
     credits: [
       { name: "Flavien IZACKOVIC", url: "https://www.behance.net/izackovflavien" },
       { name: "Sousada BOUALAPHA", url: "https://www.linkedin.com/in/sousada-boualapha-45292043b/" },
@@ -126,7 +143,8 @@ const DATA: Project[] = [
   },
   {
     slug: "3d-animation",
-    title: { fr: "Modélisation & animation 3D", en: "3D modeling & animation" },
+    archived: true,
+    title: { fr: "Modélisation & animation 3D", en: "3D modelling & animation" },
     cat: "art",
     date: "2023 - 2026",
     img: "/imgs/projects/3d/trophees.webp",
@@ -165,7 +183,7 @@ const DATA: Project[] = [
     date: "2026",
     img: "/imgs/projects/piageon/preview.webp",
     tags: ["Three.js", "Cellular Automata", "Genetic Algorithms", "Boids", "L-Systems"],
-    links: { live: "https://piageon.netlify.app/", report: "https://www.figma.com/deck/DUGsyRDwxaQwB1xq0HdGjF/PIAGEON?node-id=1-42&t=nFXCsQVsOrCzKDZA-1" },
+    links: { live: "https://piageon.netlify.app/", source: "https://github.com/AM-XIX/piageon", report: "https://www.figma.com/deck/DUGsyRDwxaQwB1xq0HdGjF/PIAGEON?node-id=1-42&t=nFXCsQVsOrCzKDZA-1" },
     intro: {
       fr: "Une simulation politique de survie d'oiseaux, entre IA et lois de la nature.",
       en: "A political bird survival simulation blending AI and nature's laws.",
@@ -179,8 +197,12 @@ const DATA: Project[] = [
       en: "Virtual world / simulation",
     },
     context: {
-      fr: "Projet expérimental autour des interactions sociales algorithmiques",
-      en: "Experimental project exploring algorithmic social interactions",
+      fr: "Projet de groupe expérimental autour des interactions sociales algorithmiques",
+      en: "Experimental group project exploring algorithmic social interactions",
+    },
+    role: {
+      fr: "Développeuse, comme le reste de l’équipe, et recherche UI.",
+      en: "Developer, like the rest of the team, and UI research.",
     },
     media: {
       images: ["/imgs/projects/piageon/preview.webp", "/imgs/projects/piageon/isle.webp", "/imgs/projects/piageon/top-isle.webp"],
@@ -331,6 +353,7 @@ const DATA: Project[] = [
   },
   {
     slug: "average-player",
+    archived: true,
     title: "Average Player",
     cat: "web",
     date: "2025",
@@ -342,8 +365,8 @@ const DATA: Project[] = [
       en: "Website built with React on top of the League of Legends API.",
     },
     desc: {
-      fr: "Mettez à profit vos connaissances de League of Legends pour découvrir les personnages et leurs compétences à travers des quiz. Grimpez dans le classement et prouvez à tous votre maîtrise du lore. Inclut un mode bonus « Smash or Pass » avec des statistiques communautaires.",
-      en: "Put your League of Legends knowledge to use and discover the champions and their abilities through quizzes. Climb the leaderboard and prove your mastery of the lore. Includes a “Smash or Pass” bonus mode with community statistics.",
+      fr: "Mettez à profit vos connaissances de League of Legends pour découvrir les personnages et leurs compétences à travers des quiz. Grimpez dans le classement et prouvez à tous votre maîtrise du lore.",
+      en: "Use your League of Legends knowledge to learn about characters and skills through quizzes. Climb the rankings and show everyone your lore expertise.",
     },
     type: {
       fr: "Site web",
@@ -354,11 +377,12 @@ const DATA: Project[] = [
       en: "Solo student project at IMAC",
     },
     media: {
-      images: ["/imgs/projects/averagePlayer/Champions.webp", "/imgs/projects/averagePlayer/Guesser.png", "/imgs/projects/averagePlayer/Scoreboard.png", "/imgs/projects/averagePlayer/SmashOrPass.webp"],
+      images: ["/imgs/projects/averagePlayer/Champions.webp", "/imgs/projects/averagePlayer/Guesser.png", "/imgs/projects/averagePlayer/Scoreboard.png"],
     },
   },
   {
     slug: "rer-a-gate",
+    archived: true,
     title: "RER A Gate",
     cat: "apps",
     date: "2024",
@@ -387,6 +411,7 @@ const DATA: Project[] = [
   },
   {
     slug: "pigeon-gate",
+    archived: true,
     title: "Pigeon Gate",
     cat: "web",
     date: "2024",
@@ -415,6 +440,7 @@ const DATA: Project[] = [
   },
   {
     slug: "moulagos",
+    archived: true,
     title: "Moulagos",
     cat: "art",
     date: "2024",
@@ -455,6 +481,7 @@ const DATA: Project[] = [
   },
   {
     slug: "elixir",
+    archived: true,
     title: "Elixir",
     cat: "web",
     date: "2023",
@@ -483,6 +510,7 @@ const DATA: Project[] = [
   },
   {
     slug: "making-of-sauvage",
+    archived: true,
     title: "Le Making-Of Sauvage",
     cat: "art",
     date: "2023",
@@ -511,6 +539,7 @@ const DATA: Project[] = [
   },
   {
     slug: "mari-e",
+    archived: true,
     title: "MARI-E",
     cat: "web",
     date: "2023",
@@ -541,6 +570,7 @@ const DATA: Project[] = [
   },
   {
     slug: "inus-tale",
+    archived: true,
     title: "Inu's Tale",
     cat: "apps",
     date: "2023",
@@ -569,6 +599,7 @@ const DATA: Project[] = [
   },
   {
     slug: "au-fil-du-temps",
+    archived: true,
     title: "Au Fil du Temps",
     cat: "web",
     date: "2022",
@@ -610,6 +641,12 @@ export const PROJECTS: Project[] = [...DATA].sort((a, b) => {
 export const FEATURED: Project[] = ["architech", "logyze", "piageon", "regard"].map(
   (slug) => PROJECTS.find((p) => p.slug === slug)!,
 );
+
+/** Projects page: highlighted first, then the collapsed archive. */
+export const MAIN_PROJECTS: Project[] = PROJECTS.filter((p) => !p.archived);
+export const ARCHIVED_PROJECTS: Project[] = PROJECTS.filter((p) => p.archived);
+/** Order used by the previous / next links of the detail pages. */
+export const PROJECT_ORDER: Project[] = [...MAIN_PROJECTS, ...ARCHIVED_PROJECTS];
 
 export const findProject = (slug: string) => PROJECTS.find((p) => p.slug === slug);
 

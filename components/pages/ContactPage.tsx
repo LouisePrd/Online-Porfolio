@@ -20,7 +20,10 @@ export default function ContactPage({ lang }: { lang: Lang }) {
 
       <main className={`${s.container} ${s.contactPage}`}>
         <div className={s.contactMain}>
-          <p className={s.contactIntro}>{f.intro}</p>
+          <div className={s.statusGroup}>
+            <p className={s.availability}>{t.availability}</p>
+            <p className={s.contactIntro}>{f.intro}</p>
+          </div>
           <ContactForm lang={lang} />
         </div>
 
