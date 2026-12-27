@@ -31,8 +31,8 @@ export async function ogImage(lang: Lang) {
   const src = `data:image/png;base64,${memoji.toString("base64")}`;
   const tagline =
     lang === "fr"
-      ? ["Développement web full-stack", "UI/UX · Projets créatifs"]
-      : ["Full-stack web development", "UI/UX · Creative projects"];
+      ? ["Du cadrage à la mise en ligne", "UI/UX · Front-end · Back-end"]
+      : ["From scoping to shipping", "UI/UX · Front-end · Back-end"];
 
   return new ImageResponse(
     (
@@ -55,7 +55,7 @@ export async function ogImage(lang: Lang) {
           <div style={{ display: "flex", position: "relative", width: 108, height: 108, borderRadius: 999, background: "#ffe600", overflow: "hidden" }}>
             <img src={src} width={106} height={106} alt="" style={{ position: "absolute", left: 1, top: 9 }} />
           </div>
-          <span style={{ fontSize: 34, fontWeight: 600, color: "#c4378a", textTransform: "uppercase", letterSpacing: 2 }}>
+          <span style={{ fontSize: 28, fontWeight: 600, color: "#c4378a", textTransform: "uppercase", letterSpacing: 1.5 }}>
             {T[lang].role}
           </span>
         </div>

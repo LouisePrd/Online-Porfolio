@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { CONTACT, type Lang, SOCIALS, T, routes } from "@/content/site";
-import { FEATURED, PROJECTS, type Project, imageCaption, projectHref, projectTitle } from "@/content/projects";
+import { FEATURED, MAIN_PROJECTS, type Project, imageCaption, projectHref, projectTitle } from "@/content/projects";
 import ExperienceTimeline from "@/components/ExperienceTimeline";
 import InspirationStrip from "@/components/InspirationStrip";
 import ProjectDrawer, { openOnPlainClick } from "@/components/ProjectDrawer";
@@ -65,10 +65,14 @@ export default function HomePage({ lang }: { lang: Lang }) {
           </div>
           <div className={s.heroCol}>
             <p className={s.intro}>{t.intro}</p>
-            <p className={s.status}>{t.now.join("  ·  ")}</p>
+            <div className={s.statusGroup}>
+              <p className={s.availability}>{t.availability}</p>
+              <p className={s.status}>{t.now.join("  ·  ")}</p>
+            </div>
             <div className={s.ctaRow}>
               <a href="#work" className={s.btnPrimary}>{t.ctaWork} ↓</a>
               <Link href={r.contact} className={s.btnHighlight}>{t.ctaContact}</Link>
+              <Link href="/cv" className={s.btnHighlight} hrefLang={lang === "fr" ? undefined : "fr"}>{t.cvLink}</Link>
             </div>
           </div>
         </div>
@@ -99,7 +103,7 @@ export default function HomePage({ lang }: { lang: Lang }) {
                 </Link>
               ))}
               <Link href={r.projects} className={`${s.btnPink} ${s.allBtn}`}>
-                {t.allProjects} ({PROJECTS.length}) →
+                {t.allProjects} ({MAIN_PROJECTS.length}) →
               </Link>
             </div>
           </div>
@@ -137,7 +141,7 @@ export default function HomePage({ lang }: { lang: Lang }) {
         </div>
       </footer>
 
-      <ProjectDrawer lang={lang} list={PROJECTS} currentId={cur} onChange={setCur} />
+      <ProjectDrawer lang={lang} list={MAIN_PROJECTS} currentId={cur} onChange={setCur} />
     </Shell>
   );
 }

@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { type Lang, T, routes } from "@/content/site";
-import { PROJECTS, type Project, type Sized, imageAlt, projectHref, projectTitle, projectTags } from "@/content/projects";
+import { PROJECT_ORDER, type Project, type Sized, imageAlt, projectHref, projectTitle, projectTags } from "@/content/projects";
 import Carousel from "@/components/Carousel";
 import ShortFooter from "@/components/ShortFooter";
 import ZoomImage from "@/components/ZoomImage";
@@ -30,9 +30,9 @@ export default function ProjectPage({ p, lang }: { p: Project; lang: Lang }) {
   const t = T[lang];
   const d = t.detail;
   const r = routes(lang);
-  const i = PROJECTS.indexOf(p);
-  const prev = PROJECTS[(i - 1 + PROJECTS.length) % PROJECTS.length];
-  const next = PROJECTS[(i + 1) % PROJECTS.length];
+  const i = PROJECT_ORDER.indexOf(p);
+  const prev = PROJECT_ORDER[(i - 1 + PROJECT_ORDER.length) % PROJECT_ORDER.length];
+  const next = PROJECT_ORDER[(i + 1) % PROJECT_ORDER.length];
   const m = p.media;
 
   const links: { href: string; label: string }[] = [];
@@ -47,6 +47,12 @@ export default function ProjectPage({ p, lang }: { p: Project; lang: Lang }) {
     { label: d.context, value: p.context[lang] },
     { label: d.tech, value: projectTags(p, lang).join(" / ") },
   ];
+
+  /** Case study blocks, shown only when filled in content/projects.ts */
+  const caseStudy = [
+    { label: d.role, value: p.role?.[lang] },
+    { label: d.result, value: p.result?.[lang] },
+  ].filter((x): x is { label: string; value: string } => Boolean(x.value));
 
   const hasMedia =
     m.videos?.length || m.videoUrl || m.iframeUrl || m.canvaUrl || m.panorama || m.images?.length || m.rows?.length || m.logos?.length || m.carousel?.length || m.verticalImages?.length || m.gifs?.length;
@@ -92,10 +98,29 @@ export default function ProjectPage({ p, lang }: { p: Project; lang: Lang }) {
               <dd>{x.value}</dd>
             </div>
           ))}
+          {p.team && p.team.length > 0 && (
+            <div className={s.pdMetaItem}>
+              <dt>{d.team}</dt>
+              <dd>
+                {p.team.map((m, k) => (
+                  <span key={m.name}>
+                    {k > 0 && ", "}
+                    {m.url ? <a href={m.url} target="_blank" rel="noopener noreferrer">{m.name}</a> : m.name}
+                  </span>
+                ))}
+              </dd>
+            </div>
+          )}
         </dl>
         <div className={s.pdAbout}>
           <h2 className={s.pdLabel}>{d.about}</h2>
           <p className={s.pdDesc}>{p.desc[lang]}</p>
+          {caseStudy.map((x) => (
+            <div key={x.label} className={s.pdCase}>
+              <h2 className={s.pdLabel}>{x.label}</h2>
+              <p className={s.pdDesc}>{x.value}</p>
+            </div>
+          ))}
         </div>
       </section>
 

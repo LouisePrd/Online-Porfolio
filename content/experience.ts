@@ -174,9 +174,9 @@ export interface Education extends Record<Lang, string> {
 }
 
 export const EDUCATION: Education[] = [
-  { years: "2026 - 2027", school: "Université Sorbonne Paris Nord", fr: "Master Design d'interface, multimédia & internet", en: "Master's in Interface Design, Multimedia & Internet" },
-  { years: "2023 - 2026", school: "ESIEE Paris - IMAC", fr: "Cycle ingénieur en ingénierie créative", en: "Engineering degree (creative engineering)" },
-  { years: "2022 - 2023", school: "Gobelins, l'école de l'image", fr: "Bachelor développement web et mobile", en: "Bachelor's in web and mobile development" },
+  { years: "2026 - 2027", school: "Université Sorbonne Paris Nord", fr: "Master Design d’interface, multimédia & internet", en: "Master’s in Interface Design, Multimedia & Internet" },
+  { years: "2023 - 2026", school: "ESIEE Paris - IMAC", fr: "Diplôme d’ingénieur, ingénierie créative", en: "Engineering degree in creative engineering" },
+  { years: "2022 - 2023", school: "Gobelins, l’école de l’image", fr: "Bachelor développement web et mobile", en: "Bachelor’s in web and mobile development" },
   { years: "2020 - 2022", school: "IUT de Paris - Université Paris Cité", fr: "DUT Informatique", en: "Two-year degree in computer science" },
 ];
 
@@ -266,12 +266,7 @@ export const SKILLS: SkillGroup[] = [
   {
     fr: { title: "Développement web", text: "Applications web, API et bases de données, du front au back." },
     en: { title: "Web development", text: "Web apps, APIs and databases, front to back." },
-    items: ["React", "Next.js", "TypeScript", "Node.js", "Firebase", "SQL / NoSQL"],
-  },
-  {
-    fr: { title: "3D, jeux & temps réel", text: "Expériences interactives dans le navigateur et moteurs de jeu." },
-    en: { title: "3D, games & real-time", text: "Interactive experiences in the browser and game engines." },
-    items: ["Three.js", "PlayCanvas", "WebXR / VR", "Unity"],
+    items: ["React", "Next.js", "TypeScript", "Node.js", "SQL / NoSQL"],
   },
   {
     fr: { title: "Design & création", text: "Interfaces, identités visuelles, 3D et vidéo." },
@@ -282,5 +277,10 @@ export const SKILLS: SkillGroup[] = [
     fr: { title: "Gestion de projet & outils", text: "Coordination d'équipes techniques, de la conception à la mise en production." },
     en: { title: "Project management & tools", text: "Coordinating technical teams, from scoping to production." },
     items: ["Agile", "JIRA", "Git / CI"],
+  },
+  {
+    fr: { title: "3D, jeux & temps réel", text: "Expériences interactives dans le navigateur et moteurs de jeu." },
+    en: { title: "3D, games & real-time", text: "Interactive experiences in the browser and game engines." },
+    items: ["Three.js", "PlayCanvas", "WebXR / VR", "Unity"],
   },
 ];
