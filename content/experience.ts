@@ -28,7 +28,7 @@ export const JOBS: Job[] = [
     tags: ["SSO", "OAuth2", "SAML / OIDC", "Data migration", "Agile"],
     fr: {
       role: "Chargée de projets techniques numériques (alternance)",
-      place: "Paris, FR",
+      place: "Paris, FR - sur site",
       dates: "Sept. 2026 - août 2027",
       summary: "Chaîne de télévision internationale francophone.",
       points: [
@@ -39,7 +39,7 @@ export const JOBS: Job[] = [
     },
     en: {
       role: "Digital Technical Project Officer (Work-study)",
-      place: "Paris, FR",
+      place: "Paris, FR - On-site",
       dates: "Sept. 2026 - Aug. 2027",
       summary: "International French-language TV network.",
       points: [
@@ -115,7 +115,7 @@ export const JOBS: Job[] = [
     tags: ["JIRA", "AB Tasty", "WordPress", "Marketing"],
     fr: {
       role: "Assistante chef de projet web (alternance)",
-      place: "Courbevoie, FR",
+      place: "Courbevoie, FR - sur site",
       dates: "Sept. 2022 - août 2023",
       summary: "Webmastering et marketing digital pour Point.P et ses marques affiliées.",
       points: [
@@ -127,7 +127,7 @@ export const JOBS: Job[] = [
     },
     en: {
       role: "Assistant Web Project Manager (Work-study)",
-      place: "Courbevoie, FR",
+      place: "Courbevoie, FR - On-site",
       dates: "Sept. 2022 - Aug. 2023",
       summary: "Webmastering and digital marketing for Point.P and affiliated brands.",
       points: [
