@@ -24,7 +24,7 @@ export default function CvPage() {
         <a href={CONTACT.cv} target="_blank" rel="noopener noreferrer" className={c.sheet} aria-label="Ouvrir le CV en PDF">
           <Image
             src="/imgs/socials/cv-preview.webp"
-            alt="CV de Louise Peridy, creative engineer : profil, formation, expérience et compétences."
+            alt="CV de Louise Peridy, développeuse full-stack, produit et design : profil, expérience, compétences, formation, projets et engagement."
             width={1323}
             height={1871}
             sizes="(max-width: 940px) 100vw, 860px"
