@@ -1280,6 +1280,13 @@ section.archive > .projGrid {
   .avatar {
     width: 72px;
   }
+  /* keep room for the memoji: the label wraps before reaching it */
+  .roleLabel {
+    font-size: 14px;
+  }
+  .heroName .roleLabel {
+    max-width: calc(100% - 76px);
+  }
 }
 
 /* Project detail page */
@@ -1992,5 +1999,8 @@ section.archive > .projGrid {
   }
   .avatarWrap {
     right: -4px;
+  }
+  .heroName .roleLabel {
+    max-width: calc(100% - 56px);
   }
 }
