@@ -36,89 +36,92 @@ export default function HomePage({ lang, year }: { lang: Lang; year: number }) {
 
   return (
     <Shell rootRef={rootRef}>
+      <a href="#main" className={s.skipLink}>{t.skipToContent}</a>
       <SiteNav lang={lang} page="home" />
 
-      <header id="top" className={`${s.hero} ${s.snap}`}>
-        <div className={s.heroHalftone} aria-hidden="true" />
-        <div className={`${s.container} ${s.heroRow}`}>
-          <div className={s.heroName}>
-            <div data-speed="-0.06" style={{ position: "relative" }}>
-              <div className={s.avatarWrap}>
-                <Image
-                  src="/imgs/props/memoji.webp"
-                  alt="Memoji Louise"
-                  width={140}
-                  height={140}
-                  className={`${s.avatar} ${avatarIn ? s.avatarIn : ""}`}
-                  onLoad={() => setAvatarIn(true)}
-                  unoptimized
-                  priority
-                />
+      <main id="main">
+        <header id="top" className={`${s.hero} ${s.snap}`}>
+          <div className={s.heroHalftone} aria-hidden="true" />
+          <div className={`${s.container} ${s.heroRow}`}>
+            <div className={s.heroName}>
+              <div data-speed="-0.06" style={{ position: "relative" }}>
+                <div className={s.avatarWrap}>
+                  <Image
+                    src="/imgs/props/memoji.webp"
+                    alt="Memoji Louise"
+                    width={140}
+                    height={140}
+                    className={`${s.avatar} ${avatarIn ? s.avatarIn : ""}`}
+                    onLoad={() => setAvatarIn(true)}
+                    unoptimized
+                    priority
+                  />
+                </div>
+                <span className={s.roleLabel}>{t.role}</span>
+                <h1 className={s.h1}>
+                  <span>Louise</span>
+                  <span className={s.h1Indent}>
+                    Peridy
+                  </span>
+                </h1>
               </div>
-              <span className={s.roleLabel}>{t.role}</span>
-              <h1 className={s.h1}>
-                <span>Louise</span>
-                <span className={s.h1Indent}>
-                  Peridy
-                </span>
-              </h1>
+            </div>
+            <div className={s.heroCol}>
+              <p className={s.intro}>{t.intro}</p>
+              <div className={s.statusGroup}>
+                <p className={s.availability}>{t.availability}</p>
+                <p className={s.status}>{t.now.join("  ·  ")}</p>
+              </div>
+              <div className={s.ctaRow}>
+                <a href="#work" className={s.btnPrimary}>{t.ctaWork} ↓</a>
+                <Link href={r.contact} className={s.btnHighlight}>{t.ctaContact}</Link>
+                <Link href="/cv" className={s.btnHighlight} hrefLang={lang === "fr" ? undefined : "fr"}>{t.cvLink}</Link>
+              </div>
             </div>
           </div>
-          <div className={s.heroCol}>
-            <p className={s.intro}>{t.intro}</p>
-            <div className={s.statusGroup}>
-              <p className={s.availability}>{t.availability}</p>
-              <p className={s.status}>{t.now.join("  ·  ")}</p>
-            </div>
-            <div className={s.ctaRow}>
-              <a href="#work" className={s.btnPrimary}>{t.ctaWork} ↓</a>
-              <Link href={r.contact} className={s.btnHighlight}>{t.ctaContact}</Link>
-              <Link href="/cv" className={s.btnHighlight} hrefLang={lang === "fr" ? undefined : "fr"}>{t.cvLink}</Link>
-            </div>
-          </div>
-        </div>
-      </header>
+        </header>
 
-      <section id="work" className={`${s.work} ${s.snap}`}>
-        <div className={s.container}>
-          <div className={s.sectionHead}>
-            <div data-speed="-0.05">
-              <h2 className={s.h2}>{t.latest}</h2>
+        <section id="work" className={`${s.work} ${s.snap}`}>
+          <div className={s.container}>
+            <div className={s.sectionHead}>
+              <div data-speed="-0.05">
+                <h2 className={s.h2}>{t.latest}</h2>
+              </div>
             </div>
-          </div>
-          <div className={s.workGrid}>
-            {lead && <LeadCard p={lead} n={1} lang={lang} onOpen={setCur} />}
-            <div className={s.sideCol}>
-              {side.map((p, i) => (
-                <Link key={p.slug} href={projectHref(p, lang)} className={`${s.cardBtn} ${s.sideCard}`} onClick={(e) => openOnPlainClick(e, () => setCur(p.slug))}>
-                  <span className={`${s.media} ${s.r169}`} style={{ display: "block" }}>
-                    <Image src={p.img} alt={imageCaption(p.img, lang)} fill sizes="(max-width: 800px) 100vw, 18vw" className={s.mediaImg} />
-                  </span>
-                  <span className={s.cardText}>
-                    <span className={s.cat}>
-                      <span className={s.num}>{String(i + 2).padStart(2, "0")}</span> {t.cats[p.cat]}
+            <div className={s.workGrid}>
+              {lead && <LeadCard p={lead} n={1} lang={lang} onOpen={setCur} />}
+              <div className={s.sideCol}>
+                {side.map((p, i) => (
+                  <Link key={p.slug} href={projectHref(p, lang)} className={`${s.cardBtn} ${s.sideCard}`} onClick={(e) => openOnPlainClick(e, () => setCur(p.slug))}>
+                    <span className={`${s.media} ${s.r169}`} style={{ display: "block" }}>
+                      <Image src={p.img} alt={imageCaption(p.img, lang)} fill sizes="(max-width: 800px) 100vw, 18vw" className={s.mediaImg} />
                     </span>
-                    <span className={s.sideTitle}>{projectTitle(p, lang)}</span>
-                    <span className={s.sideDesc}>{p.intro[lang]}</span>
-                  </span>
+                    <div className={s.cardText}>
+                      <span className={s.cat}>
+                        <span className={s.num}>{String(i + 2).padStart(2, "0")}</span> {t.cats[p.cat]}
+                      </span>
+                      <h3 className={s.sideTitle}>{projectTitle(p, lang)}</h3>
+                      <span className={s.sideDesc}>{p.intro[lang]}</span>
+                    </div>
+                  </Link>
+                ))}
+                <Link href={r.projects} className={`${s.btnPink} ${s.allBtn}`}>
+                  {t.allProjects} ({MAIN_PROJECTS.length}) →
                 </Link>
-              ))}
-              <Link href={r.projects} className={`${s.btnPink} ${s.allBtn}`}>
-                {t.allProjects} ({MAIN_PROJECTS.length}) →
-              </Link>
+              </div>
             </div>
           </div>
-        </div>
-      </section>
+        </section>
 
-      <section id="experience" className={`${s.exp} ${s.snap}`}>
-        <ExperienceTimeline lang={lang} compact />
-      </section>
+        <section id="experience" className={`${s.exp} ${s.snap}`}>
+          <ExperienceTimeline lang={lang} compact />
+        </section>
 
-      <section id="inspirations" className={`${s.insp} ${s.snap}`}>
-        <div data-speed="0.08" className={s.inspHalftone} aria-hidden="true" />
-        <InspirationStrip lang={lang} />
-      </section>
+        <section id="inspirations" className={`${s.insp} ${s.snap}`}>
+          <div data-speed="0.08" className={s.inspHalftone} aria-hidden="true" />
+          <InspirationStrip lang={lang} />
+        </section>
+      </main>
 
       <footer id="contact" className={`${s.footer} ${s.snap}`}>
         <div className={`${s.container} ${s.footerInner}`}>
@@ -164,13 +167,13 @@ function LeadCard({ p, n, lang, onOpen }: { p: Project; n: number; lang: Lang; o
           priority
         />
       </span>
-      <span className={s.cardText}>
+      <div className={s.cardText}>
         <span className={s.cat}>
           <span className={s.num}>{String(n).padStart(2, "0")}</span> {t.cats[p.cat]}
         </span>
-        <span className={s.leadTitle}>{projectTitle(p, lang)}</span>
+        <h3 className={s.leadTitle}>{projectTitle(p, lang)}</h3>
         <span className={s.leadDesc}>{p.intro[lang]}</span>
-      </span>
+      </div>
     </Link>
   );
 }

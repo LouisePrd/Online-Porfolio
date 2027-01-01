@@ -41,6 +41,24 @@
   outline-offset: 3px;
 }
 
+/* First focusable element: off screen until it gets the keyboard focus. */
+.skipLink {
+  position: fixed;
+  top: 14px;
+  left: clamp(12px, 2.5vw, 32px);
+  z-index: 80;
+  padding: 9px 18px;
+  background: var(--ink);
+  color: var(--paper) !important;
+  font-weight: 700;
+  font-size: 14px;
+  text-transform: uppercase;
+  transform: translateY(-200%);
+}
+.skipLink:focus {
+  transform: none;
+}
+
 .display {
   font-family: var(--font-display), sans-serif;
   font-weight: 400;
@@ -132,6 +150,9 @@
     display: block;
     background: none;
     border: 0;
+    /* 44px touch target; the negative margin keeps the bar at its original height */
+    min-height: 44px;
+    margin: -10.5px 0;
     padding: 2px 0;
     color: var(--paper);
     font: inherit;
@@ -497,6 +518,8 @@
   color: var(--pink-deep);
 }
 .leadTitle {
+  margin: 0;
+  font-weight: 400;
   font-family: var(--font-display), sans-serif;
   font-size: clamp(28px, 2.8vw, 42px);
   line-height: 0.95;
@@ -517,6 +540,8 @@
   overflow: hidden;
 }
 .sideTitle {
+  margin: 0;
+  font-weight: 400;
   font-family: var(--font-display), sans-serif;
   font-size: clamp(18px, 1.45vw, 22px);
   line-height: 1;
@@ -644,6 +669,10 @@
   font-size: clamp(22px, 2vw, 30px);
   line-height: 1;
   letter-spacing: -0.03em;
+}
+.tlTitles .tlCompany {
+  margin: 0;
+  font-weight: 400;
 }
 .nowBadge {
   font-family: var(--font-body), sans-serif;
@@ -781,6 +810,10 @@
   padding: var(--section-y) var(--pad-x) calc(var(--section-y) - 24px);
   overflow: hidden;
 }
+/* --pink-deep is too close to the pink background */
+.insp :focus-visible {
+  outline-color: var(--ink);
+}
 .inspHalftone {
   position: absolute;
   inset: -90px 0;
@@ -897,7 +930,7 @@
   display: block;
   margin-bottom: 4px;
   font-family: var(--font-body), sans-serif;
-  font-size: 10.5px;
+  font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.08em;
   color: var(--pink-deep);

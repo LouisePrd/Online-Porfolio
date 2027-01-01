@@ -44,13 +44,13 @@ export default function ExperienceTimeline({ lang, compact = false }: { lang: La
                         <span className={s.logoInitials}>{job.company.slice(0, 2)}</span>
                       )}
                     </span>
-                    <span className={s.tlTitles}>
-                      <span className={s.tlCompany}>
+                    <div className={s.tlTitles}>
+                      <h3 className={s.tlCompany}>
                         {job.company}
                         {job.current && <span className={s.nowBadge}>{t.current}</span>}
-                      </span>
+                      </h3>
                       <span className={s.tlRole}>{j.role}</span>
-                    </span>
+                    </div>
                   </header>
                   <p className={s.tlMeta}>
                     {j.dates} · {j.place}
