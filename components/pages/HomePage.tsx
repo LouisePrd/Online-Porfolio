@@ -14,7 +14,8 @@ import SocialIcon from "@/components/SocialIcon";
 import { useParallax } from "@/lib/useParallax";
 import s from "@/styles/site.module.css";
 
-export default function HomePage({ lang }: { lang: Lang }) {
+/** `year` comes from the server page: computed here, it could differ between the cached HTML and the browser. */
+export default function HomePage({ lang, year }: { lang: Lang; year: number }) {
   const t = T[lang];
   const r = routes(lang);
   const rootRef = useRef<HTMLDivElement>(null);
@@ -91,7 +92,7 @@ export default function HomePage({ lang }: { lang: Lang }) {
               {side.map((p, i) => (
                 <Link key={p.slug} href={projectHref(p, lang)} className={`${s.cardBtn} ${s.sideCard}`} onClick={(e) => openOnPlainClick(e, () => setCur(p.slug))}>
                   <span className={`${s.media} ${s.r169}`} style={{ display: "block" }}>
-                    <Image src={p.img} alt={imageCaption(p.img, lang)} fill sizes="(max-width: 800px) 45vw, 18vw" className={s.mediaImg} />
+                    <Image src={p.img} alt={imageCaption(p.img, lang)} fill sizes="(max-width: 800px) 100vw, 18vw" className={s.mediaImg} />
                   </span>
                   <span className={s.cardText}>
                     <span className={s.cat}>
@@ -136,7 +137,7 @@ export default function HomePage({ lang }: { lang: Lang }) {
             <a href={`mailto:${CONTACT.email}`} className={`${s.emailBtn} ${s.footerEmail}`}><span>{CONTACT.email}</span><span aria-hidden="true">→</span></a>
           </div>
           <div className={s.footerBottom}>
-            <span className={s.copyright}>© {new Date().getFullYear()} Louise Peridy</span>
+            <span className={s.copyright}>© {year} Louise Peridy</span>
           </div>
         </div>
       </footer>

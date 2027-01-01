@@ -10,5 +10,5 @@ export const metadata: Metadata = pageMeta(
 );
 
 export default function Page() {
-  return <HomePage lang="fr" />;
+  return <HomePage lang="fr" year={new Date().getFullYear()} />;
 }

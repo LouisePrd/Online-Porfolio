@@ -247,6 +247,10 @@
   padding: 5px 10px;
   margin-bottom: 24px;
 }
+/* Reserve the part of the memoji that sits over the name block (its width minus its overhang, see .avatar and .avatarWrap) */
+.heroName .roleLabel {
+  margin-right: calc(clamp(80px, 8vw, 140px) - clamp(10px, 2vw, 40px));
+}
 .h1 {
   margin: 0;
   font-family: var(--font-display), sans-serif;
@@ -1286,6 +1290,7 @@ section.archive > .projGrid {
   }
   .heroName .roleLabel {
     max-width: calc(100% - 76px);
+    margin-right: 0;
   }
 }
 
