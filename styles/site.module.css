@@ -492,13 +492,16 @@
 .mediaLight {
   background: var(--paper-2);
 }
-/* Project screenshots are ~16:9: show them whole, never cropped. */
+/* Project screenshots are ~16:9: show them whole, not cropped. */
 .r169 {
   aspect-ratio: 16 / 9;
 }
 .mediaImg {
   object-fit: contain;
   transition: transform 0.5s;
+}
+.sideCard .mediaImg {
+  object-fit: cover;
 }
 .cardBtn:hover .mediaImg {
   transform: scale(1.04);

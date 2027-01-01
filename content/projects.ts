@@ -64,11 +64,11 @@ const DATA: Project[] = [
     tags: ["React", "TypeScript", "Three.js", "React Three Fiber", "UX/UI"],
     links: { report: "https://www.figma.com/deck/3U6r8GEK6wEpg0wY5MPcrA/Logyze-Hackathon?node-id=0-20&t=fXP40zSTzigrFuit-1" },
     intro: {
-      fr: "Un prototype qui montre en direct le travail d'une équipe d'agents IA financiers, dans une tour en 3D.",
+      fr: "Un prototype qui montre en direct le travail d’une équipe d’agents IA financiers, dans une tour en 3D.",
       en: "A prototype that shows a team of financial AI agents at work, live, inside a 3D tower.",
     },
     desc: {
-      fr: "Logyze produit des analyses financières grâce à 28 agents IA, mais le travail qui mène au rapport reste invisible.\n\nNotre réponse : le montrer. L'utilisateur.rice pose une question, puis suit en direct une tour en 3D où chaque étage abrite une équipe d'agents qui cherchent l'information, la rapportent et la font vérifier. Le rapport final relie chaque chiffre à sa source et signale les désaccords entre agents. Une métaphore spatiale accessible à tous, dans un style sobre pensé pour un public financier.",
+      fr: "Logyze produit des analyses financières grâce à 28 agents IA, mais le travail qui mène au rapport reste invisible.\n\nNotre réponse : le montrer. L’utilisateur.rice pose une question, puis suit en direct une tour en 3D où chaque étage abrite une équipe d’agents qui cherchent l’information, la rapportent et la font vérifier. Le rapport final relie chaque chiffre à sa source et signale les désaccords entre agents. Une métaphore spatiale accessible à tous, dans un style sobre pensé pour un public financier.",
       en: "Logyze produces financial analyses with 28 AI agents, but the work behind the report stays invisible.\n\nOur answer: show it. Users ask a question, then watch a live 3D tower where each floor hosts a team of agents who look for information, bring it back and get it checked. The final report links every figure to its source and flags disagreements between agents. A spatial metaphor anyone can understand, in a sober style designed for a financial audience.",
     },
     type: {
@@ -76,7 +76,7 @@ const DATA: Project[] = [
       en: "Web prototype / UX/UI",
     },
     context: {
-      fr: "Hackathon d'une semaine du M2 DIMI pour la start-up Logyze",
+      fr: "Hackathon d’une semaine du M2 DIMI pour la start-up Logyze",
       en: "One-week M2 DIMI hackathon for the startup Logyze",
     },
     role: {
@@ -114,7 +114,7 @@ const DATA: Project[] = [
       en: "A SaaS solution dedicated to architects for streamlining General Technical Diagnostic (DTG) reports.",
     },
     desc: {
-      fr: "Les architectes passent des heures à rédiger des DTG sans outil dédié. Architech répond à ce besoin avec un écosystème web complet pour gérer les équipes, la collecte de données sur site et des formulaires complexes. Construite avec Next.js et Firebase, l'application met l'accent sur l'UX de la saisie de données lourde. Elle repose sur une architecture NoSQL hybride, Cloudinary pour la gestion des photos et une génération de PDF instantanée côté client, ce qui réduit considérablement le temps de production des rapports.",
+      fr: "Les architectes passent des heures à rédiger des DTG sans outil dédié. Architech répond à ce besoin avec un écosystème web complet pour gérer les équipes, la collecte de données sur site et des formulaires complexes. Construite avec Next.js et Firebase, l’application met l’accent sur l’UX de la saisie de données lourde. Elle repose sur une architecture NoSQL hybride, Cloudinary pour la gestion des photos et une génération de PDF instantanée côté client, ce qui réduit considérablement le temps de production des rapports.",
       en: "Architects spend hours creating DTGs without dedicated tools. Architech solves this by providing a complete web ecosystem to manage teams, on-site data collection and complex forms. Built with Next.js and Firebase, the application focuses on optimizing the UX of heavy data entry. It features a hybrid NoSQL architecture, Cloudinary for photo management, and instant client-side PDF generation, drastically reducing report production time.",
     },
     type: {
@@ -122,7 +122,7 @@ const DATA: Project[] = [
       en: "Web application / SaaS",
     },
     context: {
-      fr: "Projet de groupe pré-professionnel à l'IMAC",
+      fr: "Projet de groupe pré-professionnel à l’IMAC",
       en: "Pre-professional group project at IMAC",
     },
     role: {
@@ -178,18 +178,18 @@ const DATA: Project[] = [
   },
   {
     slug: "piageon",
-    title: "Piageon : L'Île aux Pigeons",
+    title: "Piageon : L’Île aux Pigeons",
     cat: "web",
     date: "2026",
     img: "/imgs/projects/piageon/preview.webp",
     tags: ["Three.js", "Cellular Automata", "Genetic Algorithms", "Boids", "L-Systems"],
     links: { live: "https://piageon.netlify.app/", source: "https://github.com/AM-XIX/piageon", report: "https://www.figma.com/deck/DUGsyRDwxaQwB1xq0HdGjF/PIAGEON?node-id=1-42&t=nFXCsQVsOrCzKDZA-1" },
     intro: {
-      fr: "Une simulation politique de survie d'oiseaux, entre IA et lois de la nature.",
+      fr: "Une simulation politique de survie d’oiseaux, entre IA et lois de la nature.",
       en: "A political bird survival simulation blending AI and nature's laws.",
     },
     desc: {
-      fr: "Piageon est un écosystème virtuel conçu pour explorer l'interaction entre plusieurs modèles algorithmiques. Dans ce monde low-poly, des pigeons autonomes évoluent, s'organisent et s'affrontent autour d'idéologies politiques. La simulation intègre des automates cellulaires de type Life pour les couches sociales, des Boids pour les déplacements et des algorithmes génétiques pour l'évolution. L'île procédurale est sculptée à partir de fractales de Mandelbrot et de bruit de Perlin, tandis que la végétation pousse grâce aux L-Systems.",
+      fr: "Piageon est un écosystème virtuel conçu pour explorer l’interaction entre plusieurs modèles algorithmiques. Dans ce monde low-poly, des pigeons autonomes évoluent, s’organisent et s’affrontent autour d’idéologies politiques. La simulation intègre des automates cellulaires de type Life pour les couches sociales, des Boids pour les déplacements et des algorithmes génétiques pour l’évolution. L’île procédurale est sculptée à partir de fractales de Mandelbrot et de bruit de Perlin, tandis que la végétation pousse grâce aux L-Systems.",
       en: "Piageon is a virtual ecosystem designed to explore the interaction between multiple algorithmic models. In this low-poly world, autonomous pigeons evolve, organize and clash over political ideologies. The simulation combines Life-like cellular automata for social layers, Boids for movement and genetic algorithms for evolution. The procedural island is sculpted using Mandelbrot fractals and Perlin noise, while vegetation grows via L-Systems.",
     },
     type: {
@@ -218,11 +218,11 @@ const DATA: Project[] = [
     tags: ["Three.js", "Vite", "JavaScript"],
     links: { live: "https://les-nananimaux.netlify.app/", source: "https://github.com/LouisePrd/les-nananimaux" },
     intro: {
-      fr: "Un projet d'art génératif 3D inspiré des Nanas de Niki de Saint Phalle.",
+      fr: "Un projet d’art génératif 3D inspiré des Nanas de Niki de Saint Phalle.",
       en: "A generative 3D art project inspired by Niki de Saint Phalle's Nanas.",
     },
     desc: {
-      fr: "Une famille interactive de créatures hybrides qui mêle les silhouettes colorées des Nanas de Niki de Saint Phalle à des attributs animaux. Chaque génération est unique, avec des poses, motifs, palettes et silhouettes personnalisables, ainsi qu'une galerie et un mode essaim.",
+      fr: "Une famille interactive de créatures hybrides qui mêle les silhouettes colorées des Nanas de Niki de Saint Phalle à des attributs animaux. Chaque génération est unique, avec des poses, motifs, palettes et silhouettes personnalisables, ainsi qu’une galerie et un mode essaim.",
       en: "An interactive family of hybrid creatures combining the colorful silhouettes of Niki de Saint Phalle's Nanas with animal attributes. Each generation is unique, with customizable poses, patterns, palettes and silhouettes, plus a gallery and a swarm mode.",
     },
     type: {
@@ -230,7 +230,7 @@ const DATA: Project[] = [
       en: "Generative art / interactive 3D",
     },
     context: {
-      fr: "Projet en binôme pour le cours d'art génératif à la Sorbonne",
+      fr: "Projet en binôme pour le cours d’art génératif à la Sorbonne",
       en: "Pair project for the generative art course at Sorbonne Paris Nord",
     },
     media: {
@@ -279,7 +279,7 @@ const DATA: Project[] = [
       en: "A mobile app to discover how your loved ones perceive you.",
     },
     desc: {
-      fr: "Une application mobile qui exprime visuellement, par l'art génératif, le contraste entre la façon dont les autres nous voient et celle dont nous nous voyons. Chaque utilisateur.rice dispose d'un espace visuel dédié : une page présentant une sphère 3D entourée d'un environnement unique. L'apparence de cette sphère (les couleurs qui l'entourent, le nombre de particules, sa luminosité et son paysage sonore) est déterminée par des algorithmes qui prennent en entrée… les perceptions des autres.",
+      fr: "Une application mobile qui exprime visuellement, par l’art génératif, le contraste entre la façon dont les autres nous voient et celle dont nous nous voyons. Chaque utilisateur.rice dispose d’un espace visuel dédié : une page présentant une sphère 3D entourée d’un environnement unique. L’apparence de cette sphère (les couleurs qui l’entourent, le nombre de particules, sa luminosité et son paysage sonore) est déterminée par des algorithmes qui prennent en entrée… les perceptions des autres.",
       en: "A mobile app designed to visually express, through generative art, the contrast between how others see us and how we see ourselves. Each user has a dedicated visual space: a page featuring a 3D sphere surrounded by a unique environment. The appearance of this sphere (the colors around it, the number of particles, its brightness and its soundscape) is determined by algorithms whose input is… the perceptions of others.",
     },
     type: {
@@ -304,11 +304,11 @@ const DATA: Project[] = [
     tags: ["C++", "OpenGL", "GLSL"],
     links: { source: "https://github.com/LouisePrd/Girly-Chaos", report: "https://canva.link/lluuu136x1fdnfh" },
     intro: {
-      fr: "Quelque part entre synthèse d'image et OpenGL : quand le jeu d'échecs classique rencontre le hasard mathématique.",
+      fr: "Quelque part entre synthèse d’image et OpenGL : quand le jeu d’échecs classique rencontre le hasard mathématique.",
       en: "Somewhere between image synthesis and OpenGL: when the classic game of chess meets mathematical randomness.",
     },
     desc: {
-      fr: "Le projet combinait trois cours du semestre : C++, OpenGL et mathématiques. L'objectif ? Réimplémenter un jeu d'échecs en 3D en y appliquant la théorie des probabilités. Nous avons par exemple créé le « Fou fou » (loi de Poisson), dont les trajectoires subissent des déviations aléatoires générées par un processus de Poisson à fréquence contrôlée.",
+      fr: "Le projet combinait trois cours du semestre : C++, OpenGL et mathématiques. L’objectif ? Réimplémenter un jeu d’échecs en 3D en y appliquant la théorie des probabilités. Nous avons par exemple créé le « Fou fou » (loi de Poisson), dont les trajectoires subissent des déviations aléatoires générées par un processus de Poisson à fréquence contrôlée.",
       en: "The project combined three courses from the semester: C++, OpenGL and mathematics. The goal? Reimplement a 3D chess game using probability theory. For example, we created the “Crazy Bishop” (Poisson distribution), whose movement paths are randomly deflected by a Poisson process with a controlled frequency.",
     },
     type: {
@@ -316,7 +316,7 @@ const DATA: Project[] = [
       en: "Software / game",
     },
     context: {
-      fr: "Projet en binôme à l'IMAC, entre C++, OpenGL et mathématiques",
+      fr: "Projet en binôme à l’IMAC, entre C++, OpenGL et mathématiques",
       en: "Two-student project at IMAC, combining C++, OpenGL and mathematics",
     },
     media: {
@@ -332,11 +332,11 @@ const DATA: Project[] = [
     tags: ["Three.js", "React", "TypeScript"],
     links: { live: "https://ply-converter.netlify.app/", source: "https://github.com/LouisePrd/Ply-Converter-ASCII" },
     intro: {
-      fr: "Un outil pour convertir des fichiers PLY vers d'autres formats.",
+      fr: "Un outil pour convertir des fichiers PLY vers d’autres formats.",
       en: "A tool for converting PLY files to other formats.",
     },
     desc: {
-      fr: "Application web pour importer des nuages de points au format .PLY, leur appliquer des transformations (rotation, visualisation interactive) et exporter les données en ASCII (.txt), plus faciles à post-traiter dans les outils d'analyse et les pipelines lidar.",
+      fr: "Application web pour importer des nuages de points au format .PLY, leur appliquer des transformations (rotation, visualisation interactive) et exporter les données en ASCII (.txt), plus faciles à post-traiter dans les outils d’analyse et les pipelines lidar.",
       en: "Web application for importing .PLY point clouds, applying transformations (rotation, interactive visualization) and exporting the data as ASCII (.txt), which is easier to post-process in analysis tools and lidar pipelines.",
     },
     type: {
@@ -361,7 +361,7 @@ const DATA: Project[] = [
     tags: ["React", "Supabase", "Riot Games API"],
     links: { source: "https://github.com/LouisePrd/Average-Player" },
     intro: {
-      fr: "Site créé avec React à partir de l'API de League of Legends.",
+      fr: "Site créé avec React à partir de l’API de League of Legends.",
       en: "Website built with React on top of the League of Legends API.",
     },
     desc: {
@@ -373,7 +373,7 @@ const DATA: Project[] = [
       en: "Website",
     },
     context: {
-      fr: "Projet étudiant en solo à l'IMAC",
+      fr: "Projet étudiant en solo à l’IMAC",
       en: "Solo student project at IMAC",
     },
     media: {
@@ -394,7 +394,7 @@ const DATA: Project[] = [
       en: "Build your own RER stations and defend them against mean ticket inspectors!",
     },
     desc: {
-      fr: "Pour célébrer le RER A, nous lui avons dédié un Tower Defense. Construisez vos propres gares et défendez-les contre d'affreux contrôleurs et des mamies sournoises. Le.la joueur.euse doit gérer son budget pour placer des tours aux attributs spécifiques et survivre à des vagues d'ennemis de plus en plus difficiles.",
+      fr: "Pour célébrer le RER A, nous lui avons dédié un Tower Defense. Construisez vos propres gares et défendez-les contre d’affreux contrôleurs et des mamies sournoises. Le.la joueur.euse doit gérer son budget pour placer des tours aux attributs spécifiques et survivre à des vagues d’ennemis de plus en plus difficiles.",
       en: "To celebrate the RER A, we dedicated a tower defense game to it. Build your own stations and defend them against nasty ticket inspectors and sneaky grannies. Players manage their budget to place towers with specific attributes and survive increasingly difficult waves of enemies.",
     },
     type: {
@@ -402,7 +402,7 @@ const DATA: Project[] = [
       en: "Video game (tower defense)",
     },
     context: {
-      fr: "Projet étudiant à l'IMAC",
+      fr: "Projet étudiant à l’IMAC",
       en: "Student project at IMAC",
     },
     media: {
@@ -423,7 +423,7 @@ const DATA: Project[] = [
       en: "Discover a one-of-a-kind social network to catalog pigeons and connect with fellow enthusiasts!",
     },
     desc: {
-      fr: "Pigeon Gate est un véritable réseau social dédié aux pigeons. Les utilisateur.rices peuvent s'inscrire, se connecter, consulter les publications des autres, commenter et liker leurs oiseaux. Le site propose des profils, un système de notation et un catalogue des pigeons aperçus chaque jour.",
+      fr: "Pigeon Gate est un véritable réseau social dédié aux pigeons. Les utilisateur.rices peuvent s’inscrire, se connecter, consulter les publications des autres, commenter et liker leurs oiseaux. Le site propose des profils, un système de notation et un catalogue des pigeons aperçus chaque jour.",
       en: "Pigeon Gate is a full-fledged social network dedicated to pigeons. Users can sign up, log in, browse other users' posts, and comment on and like their birds. It features user profiles, a rating system and a catalog of daily pigeon sightings.",
     },
     type: {
@@ -431,7 +431,7 @@ const DATA: Project[] = [
       en: "Social network (website)",
     },
     context: {
-      fr: "Projet étudiant à l'IMAC",
+      fr: "Projet étudiant à l’IMAC",
       en: "Student project at IMAC",
     },
     media: {
@@ -452,11 +452,11 @@ const DATA: Project[] = [
       en: "A cheeky chocolate brand designed for Gen Z: identity, themed kits and an e-commerce website.",
     },
     desc: {
-      fr: "Moulagos est une marque fictive de chocolat imaginée pour faire passer une chocolaterie à l'image vieillissante vers une marque moderne qui parle aux jeunes. Le chocolat devient le prétexte de moments à partager, à travers des kits à thèmes qui ne se prennent pas au sérieux : Kit Quitté, Kit Sans Valentin, Kit Brillax au Max… Nous avons mené la démarche de bout en bout : mind map de la stratégie, persona et parcours utilisateur, création du logo et de la mascotte, design des packagings puis maquettes du site e-commerce, itérées sur plusieurs versions.",
+      fr: "Moulagos est une marque fictive de chocolat imaginée pour faire passer une chocolaterie à l’image vieillissante vers une marque moderne qui parle aux jeunes. Le chocolat devient le prétexte de moments à partager, à travers des kits à thèmes qui ne se prennent pas au sérieux : Kit Quitté, Kit Sans Valentin, Kit Brillax au Max… Nous avons mené la démarche de bout en bout : mind map de la stratégie, persona et parcours utilisateur, création du logo et de la mascotte, design des packagings puis maquettes du site e-commerce, itérées sur plusieurs versions.",
       en: "Moulagos is a fictional chocolate brand created to turn an old-fashioned chocolate maker into a modern brand that speaks to young people. Chocolate becomes an excuse for shared moments, through themed kits that don't take themselves too seriously: the Dumped Kit, the No-Valentine Kit, the Glow Party Kit… We covered the whole process: strategy mind map, persona and user journey, logo and mascot, packaging design, and e-commerce website mockups iterated over several versions.",
     },
     type: { fr: "Identité de marque / packaging / UX", en: "Brand identity / packaging / UX" },
-    context: { fr: "Projet de groupe en première année à l'IMAC", en: "First-year group project at IMAC" },
+    context: { fr: "Projet de groupe en première année à l’IMAC", en: "First-year group project at IMAC" },
     media: {
       logos: [
         { src: "/imgs/projects/moulagos/logo.webp", w: 1000, h: 579 },
@@ -493,7 +493,7 @@ const DATA: Project[] = [
       en: "A website dedicated to discovering and crafting cocktails using a public API.",
     },
     desc: {
-      fr: "Plongez dans l'univers des cocktails avec Elixir. Trouvez des recettes pour toutes les envies, ou réveillez le mixologue qui sommeille en vous en devinant les ingrédients dans le mode jeu interactif.",
+      fr: "Plongez dans l’univers des cocktails avec Elixir. Trouvez des recettes pour toutes les envies, ou réveillez le mixologue qui sommeille en vous en devinant les ingrédients dans le mode jeu interactif.",
       en: "Dive into the world of cocktails with Elixir. Find recipes for every craving, or awaken your inner mixologist by guessing the ingredients in the interactive game mode.",
     },
     type: {
@@ -501,7 +501,7 @@ const DATA: Project[] = [
       en: "Website",
     },
     context: {
-      fr: "Projet étudiant à l'IMAC",
+      fr: "Projet étudiant à l’IMAC",
       en: "Student project at IMAC",
     },
     media: {
@@ -518,11 +518,11 @@ const DATA: Project[] = [
     tags: ["After Effects", "Premiere Pro", "Photoshop"],
     links: {},
     intro: {
-      fr: "Court-métrage sur les coulisses de l'audiovisuel.",
+      fr: "Court-métrage sur les coulisses de l’audiovisuel.",
       en: "Short film about what goes on behind the scenes of audiovisual production.",
     },
     desc: {
-      fr: "Dans le cadre de notre cours d'audiovisuel, au premier semestre de première année à l'IMAC, nous avons réalisé un court-métrage en groupe. Rien n'était scénarisé : il fallait s'adapter à chaque situation. Nous nous sommes immergés dans des tournages et des répétitions pour récolter un maximum de matière.",
+      fr: "Dans le cadre de notre cours d’audiovisuel, au premier semestre de première année à l’IMAC, nous avons réalisé un court-métrage en groupe. Rien n’était scénarisé : il fallait s’adapter à chaque situation. Nous nous sommes immergés dans des tournages et des répétitions pour récolter un maximum de matière.",
       en: "As part of our audiovisual course, in the first semester of our first year at IMAC, we made a short film as a group. Nothing was scripted: we had to adapt to every situation. We immersed ourselves in film shoots and rehearsals to gather as much footage as possible.",
     },
     type: {
@@ -530,7 +530,7 @@ const DATA: Project[] = [
       en: "Film",
     },
     context: {
-      fr: "Premier semestre à l'IMAC, dans le cadre du cours d'audiovisuel",
+      fr: "Premier semestre à l’IMAC, dans le cadre du cours d’audiovisuel",
       en: "First semester at IMAC, as part of the audiovisual course",
     },
     media: {
@@ -547,11 +547,11 @@ const DATA: Project[] = [
     tags: ["WebXR", "Three.js", "DALL-E", "JavaScript"],
     links: { source: "https://github.com/LouisePrd/Workshop-Orangerie" },
     intro: {
-      fr: "Explorez l'univers de Marie Laurencin à travers une expérience AR à 360°.",
+      fr: "Explorez l’univers de Marie Laurencin à travers une expérience AR à 360°.",
       en: "Explore the world of Marie Laurencin through a 360° AR experience.",
     },
     desc: {
-      fr: "Découvrez la vie de Marie Laurencin à travers « Les Biches », un hommage à son parcours d'artiste pionnière. Grâce à la WebXR, il suffit de scanner le tableau avec son téléphone pour déclencher une expérience en réalité augmentée à 360°, qui mêle le style graphique de l'artiste à des visuels générés par IA.",
+      fr: "Découvrez la vie de Marie Laurencin à travers « Les Biches », un hommage à son parcours d’artiste pionnière. Grâce à la WebXR, il suffit de scanner le tableau avec son téléphone pour déclencher une expérience en réalité augmentée à 360°, qui mêle le style graphique de l’artiste à des visuels générés par IA.",
       en: "Discover the life of Marie Laurencin through “Les Biches”, a tribute to her path as a pioneering woman artist. With WebXR, scanning the painting with your phone triggers a 360° augmented reality experience that blends the artist's graphic style with AI-generated visuals.",
     },
     type: {
@@ -582,7 +582,7 @@ const DATA: Project[] = [
       en: "Interactive game developed with Godot for a Gobelins project.",
     },
     desc: {
-      fr: "Dans un petit village en périphérie de Kyoto, on célèbre un matsuri. À la suite d'un rituel, un inugami et un humain se retrouvent liés l'un à l'autre, mais une catastrophe survient et de nombreux yōkai envahissent le monde des humains. Ils doivent coopérer pour ramener le yōkai protagoniste dans son monde avant la fin du temps imparti, tout en survivant à la menace d'entités malveillantes.",
+      fr: "Dans un petit village en périphérie de Kyoto, on célèbre un matsuri. À la suite d’un rituel, un inugami et un humain se retrouvent liés l’un à l’autre, mais une catastrophe survient et de nombreux yōkai envahissent le monde des humains. Ils doivent coopérer pour ramener le yōkai protagoniste dans son monde avant la fin du temps imparti, tout en survivant à la menace d’entités malveillantes.",
       en: "In a small village on the outskirts of Kyoto, a matsuri is being celebrated. Following a ritual, an inugami and a human find themselves bound to one another, but a disaster strikes and many yōkai spill into the human world. They must work together to send the yōkai protagonist back to his world before time runs out, while surviving the threat of malevolent entities.",
     },
     type: {
@@ -611,7 +611,7 @@ const DATA: Project[] = [
       en: "A graphic introspection into the emotions of the Gobelins BDDI 2023 class.",
     },
     desc: {
-      fr: "L'objectif de ce projet était de créer en groupe un site de data visualisation. Résultat : une introspection graphique sur les émotions de la promo BDDI 2023. Nous voulions explorer le paradoxe entre le quantifiable (les statistiques) et ce qui semble impossible à quantifier : les émotions.",
+      fr: "L’objectif de ce projet était de créer en groupe un site de data visualisation. Résultat : une introspection graphique sur les émotions de la promo BDDI 2023. Nous voulions explorer le paradoxe entre le quantifiable (les statistiques) et ce qui semble impossible à quantifier : les émotions.",
       en: "The goal of this project was to build a data visualization website as a group. The result: a graphic introspection into the emotions of the BDDI 2023 class. We wanted to explore the paradox between what can be measured (statistics) and what seems impossible to measure: emotions.",
     },
     type: {

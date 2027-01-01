@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
 import type { Lang } from "@/content/site";
 import { SITE_NAME, SITE_URL } from "@/lib/seo";
@@ -21,6 +21,8 @@ export function rootMetadata(lang: Lang): Metadata {
     icons: { icon: "/imgs/props/memoji.png" },
   };
 }
+
+export const rootViewport: Viewport = { themeColor: "#fafaf7" };
 
 export default function RootLayout({ lang, children }: { lang: Lang; children: ReactNode }) {
   return (
